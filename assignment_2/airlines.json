@@ -1,0 +1,7797 @@
+[
+    {
+        "id": 0,
+        "code": "02Q",
+        "name": "Titan Airways"
+    },
+    {
+        "id": 1,
+        "code": "04Q",
+        "name": "Tradewind Aviation"
+    },
+    {
+        "id": 2,
+        "code": "05Q",
+        "name": "Comlux Aviation, AG"
+    },
+    {
+        "id": 3,
+        "code": "06Q",
+        "name": "Master Top Linhas Aereas Ltd."
+    },
+    {
+        "id": 4,
+        "code": "07Q",
+        "name": "Flair Airlines Ltd."
+    },
+    {
+        "id": 5,
+        "code": "09Q",
+        "name": "Swift Air, LLC"
+    },
+    {
+        "id": 6,
+        "code": "0BQ",
+        "name": "DCA"
+    },
+    {
+        "id": 7,
+        "code": "0CQ",
+        "name": "ACM AIR CHARTER GmbH"
+    },
+    {
+        "id": 8,
+        "code": "0GQ",
+        "name": "Inter Island Airways, d/b/a Inter Island Air"
+    },
+    {
+        "id": 9,
+        "code": "0HQ",
+        "name": "Polar Airlines de Mexico d/b/a Nova Air"
+    },
+    {
+        "id": 10,
+        "code": "0J",
+        "name": "JetClub AG"
+    },
+    {
+        "id": 11,
+        "code": "0JQ",
+        "name": "Vision Airlines"
+    },
+    {
+        "id": 12,
+        "code": "0KQ",
+        "name": "Mokulele Flight Services, Inc."
+    },
+    {
+        "id": 13,
+        "code": "0LQ",
+        "name": "Metropix UK, LLP."
+    },
+    {
+        "id": 14,
+        "code": "0MQ",
+        "name": "Multi-Aero, Inc. d/b/a Air Choice One"
+    },
+    {
+        "id": 15,
+        "code": "0OQ",
+        "name": "Open Skies"
+    },
+    {
+        "id": 16,
+        "code": "0Q",
+        "name": "Flying Service N.V."
+    },
+    {
+        "id": 17,
+        "code": "0QQ",
+        "name": "TAG Aviation (UK) Ltd."
+    },
+    {
+        "id": 18,
+        "code": "0RQ",
+        "name": "TAG Aviation Espana S.L."
+    },
+    {
+        "id": 19,
+        "code": "0TQ",
+        "name": "Corporatejets, XXI"
+    },
+    {
+        "id": 20,
+        "code": "0UQ",
+        "name": "Comlux Malta, Ltd."
+    },
+    {
+        "id": 21,
+        "code": "0VQ",
+        "name": "Ocean Sky (UK) Limited"
+    },
+    {
+        "id": 22,
+        "code": "0WQ",
+        "name": "Avjet Corporation"
+    },
+    {
+        "id": 23,
+        "code": "0YQ",
+        "name": "Comlux Malta Ltd."
+    },
+    {
+        "id": 24,
+        "code": "10Q",
+        "name": "Swiss Air Ambulance"
+    },
+    {
+        "id": 25,
+        "code": "12Q",
+        "name": "Unijet"
+    },
+    {
+        "id": 26,
+        "code": "13Q",
+        "name": "Chartright Air Inc."
+    },
+    {
+        "id": 27,
+        "code": "14Q",
+        "name": "London Air Services Limited"
+    },
+    {
+        "id": 28,
+        "code": "15Q",
+        "name": "Air Alsie A/S"
+    },
+    {
+        "id": 29,
+        "code": "16_",
+        "name": "PSA Airlines Inc."
+    },
+    {
+        "id": 30,
+        "code": "17_",
+        "name": "Piedmont Airlines"
+    },
+    {
+        "id": 31,
+        "code": "17Q",
+        "name": "Albinati Aeronautics SA"
+    },
+    {
+        "id": 32,
+        "code": "1AQ",
+        "name": "Charter Air Transport, Inc."
+    },
+    {
+        "id": 33,
+        "code": "1BQ",
+        "name": "Dynamic Airways, LLC"
+    },
+    {
+        "id": 34,
+        "code": "1DQ",
+        "name": "Island Airlines LLC"
+    },
+    {
+        "id": 35,
+        "code": "1EQ",
+        "name": "KaiserAir, Inc."
+    },
+    {
+        "id": 36,
+        "code": "1FQ",
+        "name": "Alsek Air"
+    },
+    {
+        "id": 37,
+        "code": "1HQ",
+        "name": "International Jet Management GmbH"
+    },
+    {
+        "id": 38,
+        "code": "1I",
+        "name": "Sky Trek International Airlines"
+    },
+    {
+        "id": 39,
+        "code": "1IQ",
+        "name": "Jet link AG"
+    },
+    {
+        "id": 40,
+        "code": "1JQ",
+        "name": "Exec Direct Aviation Services Limited"
+    },
+    {
+        "id": 41,
+        "code": "1LQ",
+        "name": "Bertelsmann Aviation GmbH"
+    },
+    {
+        "id": 42,
+        "code": "1MQ",
+        "name": "Twin Cities Air Service LLC"
+    },
+    {
+        "id": 43,
+        "code": "1NQ",
+        "name": "JSC The 224th Flight Unit State Airlines"
+    },
+    {
+        "id": 44,
+        "code": "1PQ",
+        "name": "Makani Kai Air Charters"
+    },
+    {
+        "id": 45,
+        "code": "1QQ",
+        "name": "City Wings Inc dba Seaflight"
+    },
+    {
+        "id": 46,
+        "code": "1RQ",
+        "name": "Sun Air Express LLC dba Sun Air International"
+    },
+    {
+        "id": 47,
+        "code": "1SQ",
+        "name": "Star Marianas Air Inc."
+    },
+    {
+        "id": 48,
+        "code": "1TQ",
+        "name": "Rhoades Aviation dba Transair"
+    },
+    {
+        "id": 49,
+        "code": "2E",
+        "name": "Smokey Bay Air Inc."
+    },
+    {
+        "id": 50,
+        "code": "2F",
+        "name": "Frontier Flying Service"
+    },
+    {
+        "id": 51,
+        "code": "2K",
+        "name": "Aerolineas Galapagos S A Aerogal"
+    },
+    {
+        "id": 52,
+        "code": "2M",
+        "name": "Midway Express Airlines"
+    },
+    {
+        "id": 53,
+        "code": "2O",
+        "name": "Island Air Service"
+    },
+    {
+        "id": 54,
+        "code": "2R",
+        "name": "Regal Air"
+    },
+    {
+        "id": 55,
+        "code": "2T",
+        "name": "Canada 3000 Airlines Ltd."
+    },
+    {
+        "id": 56,
+        "code": "2U",
+        "name": "Valley Air Express Inc."
+    },
+    {
+        "id": 57,
+        "code": "37_",
+        "name": "Zeal 320"
+    },
+    {
+        "id": 58,
+        "code": "3C",
+        "name": "Regions Air, Inc."
+    },
+    {
+        "id": 59,
+        "code": "3F",
+        "name": "Pacific Airways, Inc."
+    },
+    {
+        "id": 60,
+        "code": "3M",
+        "name": "Silver Airways"
+    },
+    {
+        "id": 61,
+        "code": "3S",
+        "name": "AeroLogic GmbH"
+    },
+    {
+        "id": 62,
+        "code": "3U",
+        "name": "Sichuan Airlines Co Ltd."
+    },
+    {
+        "id": 63,
+        "code": "4B",
+        "name": "Olson Air Service"
+    },
+    {
+        "id": 64,
+        "code": "4C",
+        "name": "Aerovias de Intergracian Regional"
+    },
+    {
+        "id": 65,
+        "code": "4E",
+        "name": "Tanana Air Service"
+    },
+    {
+        "id": 66,
+        "code": "4E (1)",
+        "name": "British Airtours Limited"
+    },
+    {
+        "id": 67,
+        "code": "4H",
+        "name": "Belize Trans Air"
+    },
+    {
+        "id": 68,
+        "code": "4M",
+        "name": "LAN Argentina"
+    },
+    {
+        "id": 69,
+        "code": "4M (1)",
+        "name": "Lan Dominica"
+    },
+    {
+        "id": 70,
+        "code": "4N",
+        "name": "Air North"
+    },
+    {
+        "id": 71,
+        "code": "4O",
+        "name": "ABC Aerolineas SA de CV dba Interjet"
+    },
+    {
+        "id": 72,
+        "code": "4R",
+        "name": "Regent Air Corporation"
+    },
+    {
+        "id": 73,
+        "code": "4S",
+        "name": "Sol Air (Aero Hunduras)"
+    },
+    {
+        "id": 74,
+        "code": "4S (1)",
+        "name": "Conner Air Lines Inc."
+    },
+    {
+        "id": 75,
+        "code": "4T",
+        "name": "Belair Airlines Ltd."
+    },
+    {
+        "id": 76,
+        "code": "4W",
+        "name": "Warbelow"
+    },
+    {
+        "id": 77,
+        "code": "4Y",
+        "name": "Yute Air Aka Flight Alaska"
+    },
+    {
+        "id": 78,
+        "code": "5B",
+        "name": "Bellair Inc."
+    },
+    {
+        "id": 79,
+        "code": "5C",
+        "name": "C.A.L Cargo Airlines"
+    },
+    {
+        "id": 80,
+        "code": "5D",
+        "name": "Aerolitoral"
+    },
+    {
+        "id": 81,
+        "code": "5F",
+        "name": "Arctic Circle Air Service"
+    },
+    {
+        "id": 82,
+        "code": "5G",
+        "name": "Skyservice Airlines, Inc."
+    },
+    {
+        "id": 83,
+        "code": "5G (1)",
+        "name": "Queen Air"
+    },
+    {
+        "id": 84,
+        "code": "5J",
+        "name": "Private Jet Expeditions"
+    },
+    {
+        "id": 85,
+        "code": "5L",
+        "name": "Aerosur"
+    },
+    {
+        "id": 86,
+        "code": "5V",
+        "name": "Tatonduk Outfitters Limited d/b/a Everts Air Alaska and Everts Air Cargo"
+    },
+    {
+        "id": 87,
+        "code": "5X",
+        "name": "United Parcel Service"
+    },
+    {
+        "id": 88,
+        "code": "5Y",
+        "name": "Atlas Air Inc."
+    },
+    {
+        "id": 89,
+        "code": "6A",
+        "name": "Aviacsa Airlines"
+    },
+    {
+        "id": 90,
+        "code": "6B",
+        "name": "TUIfly Nordic A.B."
+    },
+    {
+        "id": 91,
+        "code": "6C",
+        "name": "Cape Smythe Air Service"
+    },
+    {
+        "id": 92,
+        "code": "6F",
+        "name": "Laker Airways Inc."
+    },
+    {
+        "id": 93,
+        "code": "6H",
+        "name": "Israir Airlines"
+    },
+    {
+        "id": 94,
+        "code": "6P",
+        "name": "Pacific East Air Inc."
+    },
+    {
+        "id": 95,
+        "code": "6R",
+        "name": "Aerounion Aerotransporte de Carga Union SA de CV"
+    },
+    {
+        "id": 96,
+        "code": "6U",
+        "name": "Air Ukraine"
+    },
+    {
+        "id": 97,
+        "code": "6Y",
+        "name": "Nicaraguense De Aviacion Sa"
+    },
+    {
+        "id": 98,
+        "code": "7B",
+        "name": "Krasair"
+    },
+    {
+        "id": 99,
+        "code": "7C",
+        "name": "Jeju Air Co Ltd."
+    },
+    {
+        "id": 100,
+        "code": "7F",
+        "name": "First Air"
+    },
+    {
+        "id": 101,
+        "code": "7G",
+        "name": "MK Airlines Ltd."
+    },
+    {
+        "id": 102,
+        "code": "7G (1)",
+        "name": "Bellair Inc. (1)"
+    },
+    {
+        "id": 103,
+        "code": "7H",
+        "name": "Era Aviation"
+    },
+    {
+        "id": 104,
+        "code": "7I",
+        "name": "Insel Air International B V"
+    },
+    {
+        "id": 105,
+        "code": "7M",
+        "name": "Aeromonterrey S.A."
+    },
+    {
+        "id": 106,
+        "code": "7N",
+        "name": "Inland Aviation Services"
+    },
+    {
+        "id": 107,
+        "code": "7P",
+        "name": "Apa International Air S.A."
+    },
+    {
+        "id": 108,
+        "code": "7Q",
+        "name": "Pan American World Airways Dominicana"
+    },
+    {
+        "id": 109,
+        "code": "7S",
+        "name": "Arctic Transportation"
+    },
+    {
+        "id": 110,
+        "code": "7S (1)",
+        "name": "Skystar International Inc."
+    },
+    {
+        "id": 111,
+        "code": "7Z",
+        "name": "Lb Limited"
+    },
+    {
+        "id": 112,
+        "code": "8C",
+        "name": "Air Transport International"
+    },
+    {
+        "id": 113,
+        "code": "8D",
+        "name": "Servant Air Inc."
+    },
+    {
+        "id": 114,
+        "code": "8E",
+        "name": "Bering Air Inc."
+    },
+    {
+        "id": 115,
+        "code": "8F",
+        "name": "Wilburs Inc."
+    },
+    {
+        "id": 116,
+        "code": "8J",
+        "name": "Jetall Airways"
+    },
+    {
+        "id": 117,
+        "code": "8L",
+        "name": "Servicio Aereo Leo Lopez"
+    },
+    {
+        "id": 118,
+        "code": "8N",
+        "name": "Flagship Airlines Inc."
+    },
+    {
+        "id": 119,
+        "code": "8Q",
+        "name": "Baker Aviation Inc."
+    },
+    {
+        "id": 120,
+        "code": "8R",
+        "name": "Edelweiss Air Ag"
+    },
+    {
+        "id": 121,
+        "code": "8V",
+        "name": "Wright Air Service"
+    },
+    {
+        "id": 122,
+        "code": "9E",
+        "name": "Endeavor Air Inc."
+    },
+    {
+        "id": 123,
+        "code": "9J",
+        "name": "Pacific Island Aviation"
+    },
+    {
+        "id": 124,
+        "code": "9K",
+        "name": "Cape Air"
+    },
+    {
+        "id": 125,
+        "code": "9L",
+        "name": "Colgan Air"
+    },
+    {
+        "id": 126,
+        "code": "9M",
+        "name": "Central Mountain Air"
+    },
+    {
+        "id": 127,
+        "code": "9N",
+        "name": "ANA & JP Express Co. Ltd."
+    },
+    {
+        "id": 128,
+        "code": "9R",
+        "name": "Flagship Express Services"
+    },
+    {
+        "id": 129,
+        "code": "9S",
+        "name": "Southern Air Inc."
+    },
+    {
+        "id": 130,
+        "code": "9T",
+        "name": "TravelspanGT, Inc. S.A."
+    },
+    {
+        "id": 131,
+        "code": "9V",
+        "name": "Avior Airlines, C.A."
+    },
+    {
+        "id": 132,
+        "code": "9W",
+        "name": "Jet Airways (India) Limited"
+    },
+    {
+        "id": 133,
+        "code": "A0",
+        "name": "Elysair d/b/a L''Avion"
+    },
+    {
+        "id": 134,
+        "code": "A2",
+        "name": "Cielos De Peru"
+    },
+    {
+        "id": 135,
+        "code": "A4",
+        "name": "Southern Wind Airlines"
+    },
+    {
+        "id": 136,
+        "code": "A7",
+        "name": "Air Comet S.A."
+    },
+    {
+        "id": 137,
+        "code": "A7 (1)",
+        "name": "Air 21"
+    },
+    {
+        "id": 138,
+        "code": "AA",
+        "name": "American Airlines Inc."
+    },
+    {
+        "id": 139,
+        "code": "AAA",
+        "name": "Associated Aviation Act."
+    },
+    {
+        "id": 140,
+        "code": "AAB",
+        "name": "Antilles Air Boats Inc."
+    },
+    {
+        "id": 141,
+        "code": "AAE",
+        "name": "AAA Airlines"
+    },
+    {
+        "id": 142,
+        "code": "AAI",
+        "name": "Audi Air Inc."
+    },
+    {
+        "id": 143,
+        "code": "AAL",
+        "name": "Argosy Air Lines Inc."
+    },
+    {
+        "id": 144,
+        "code": "AAP",
+        "name": "Armstrong Air Service Inc."
+    },
+    {
+        "id": 145,
+        "code": "AAQ",
+        "name": "Advance Air Charters"
+    },
+    {
+        "id": 146,
+        "code": "AAR",
+        "name": "Altair Airlines Inc."
+    },
+    {
+        "id": 147,
+        "code": "AAT",
+        "name": "Air Sunshine Inc."
+    },
+    {
+        "id": 148,
+        "code": "AAV",
+        "name": "Alpine Air"
+    },
+    {
+        "id": 149,
+        "code": "AAZ",
+        "name": "Alaska Aeronautical Indust."
+    },
+    {
+        "id": 150,
+        "code": "AB",
+        "name": "Air Berlin PLC and CO"
+    },
+    {
+        "id": 151,
+        "code": "ABH",
+        "name": "Air Bahia"
+    },
+    {
+        "id": 152,
+        "code": "ABI",
+        "name": "Airbama Incorporated"
+    },
+    {
+        "id": 153,
+        "code": "ABO",
+        "name": "Aeronaves Boringuena Inc."
+    },
+    {
+        "id": 154,
+        "code": "ABX",
+        "name": "ABX Air, Inc."
+    },
+    {
+        "id": 155,
+        "code": "AC",
+        "name": "Air Canada"
+    },
+    {
+        "id": 156,
+        "code": "ACA",
+        "name": "Alaska Central Airways Inc."
+    },
+    {
+        "id": 157,
+        "code": "ACD",
+        "name": "Academy Airlines"
+    },
+    {
+        "id": 158,
+        "code": "ACG",
+        "name": "Air Cargo Express Inc."
+    },
+    {
+        "id": 159,
+        "code": "ACH",
+        "name": "Island Airlines Hawaii Inc."
+    },
+    {
+        "id": 160,
+        "code": "ACI",
+        "name": "AAA-Action Air Carrier Inc."
+    },
+    {
+        "id": 161,
+        "code": "ACJ",
+        "name": "Atlantic Coast Jet Inc."
+    },
+    {
+        "id": 162,
+        "code": "ACK",
+        "name": "Air Central Inc."
+    },
+    {
+        "id": 163,
+        "code": "ACL",
+        "name": "Check-Air Inc."
+    },
+    {
+        "id": 164,
+        "code": "ACN",
+        "name": "Alliance Airlines"
+    },
+    {
+        "id": 165,
+        "code": "ACO",
+        "name": "Air Cargo Enterprises Inc."
+    },
+    {
+        "id": 166,
+        "code": "ACP",
+        "name": "Air Chaparral Inc."
+    },
+    {
+        "id": 167,
+        "code": "ACQ",
+        "name": "Aeronautica De Cancun"
+    },
+    {
+        "id": 168,
+        "code": "ACS",
+        "name": "Alamo Commuter Airlines"
+    },
+    {
+        "id": 169,
+        "code": "ACT",
+        "name": "Air Central Inc. (1)"
+    },
+    {
+        "id": 170,
+        "code": "ACW",
+        "name": "Transwest Air Express"
+    },
+    {
+        "id": 171,
+        "code": "AD",
+        "name": "Avia Leasing Company"
+    },
+    {
+        "id": 172,
+        "code": "ADB",
+        "name": "Antonov Company"
+    },
+    {
+        "id": 173,
+        "code": "ADQ",
+        "name": "Aeronaves Del Peru"
+    },
+    {
+        "id": 174,
+        "code": "ADR",
+        "name": "Adirondack Airlines"
+    },
+    {
+        "id": 175,
+        "code": "ADV",
+        "name": "Advantage Airlines"
+    },
+    {
+        "id": 176,
+        "code": "AE",
+        "name": "Air Europe Limited"
+    },
+    {
+        "id": 177,
+        "code": "AEC",
+        "name": "Astec Air East Inc."
+    },
+    {
+        "id": 178,
+        "code": "AED",
+        "name": "Air East Of Delaware Inc."
+    },
+    {
+        "id": 179,
+        "code": "AEF",
+        "name": "Aero Freight"
+    },
+    {
+        "id": 180,
+        "code": "AEO",
+        "name": "Aero Coach"
+    },
+    {
+        "id": 181,
+        "code": "AEQ",
+        "name": "Air Caravane Inc."
+    },
+    {
+        "id": 182,
+        "code": "AEX",
+        "name": "Air Excursions LLC (1)"
+    },
+    {
+        "id": 183,
+        "code": "AF",
+        "name": "Compagnie Nat''l Air France"
+    },
+    {
+        "id": 184,
+        "code": "AFA",
+        "name": "American Flag Airlines Inc."
+    },
+    {
+        "id": 185,
+        "code": "AFE",
+        "name": "Air Florida Express"
+    },
+    {
+        "id": 186,
+        "code": "AFG",
+        "name": "American Flight Group"
+    },
+    {
+        "id": 187,
+        "code": "AFQ",
+        "name": "Aero B Venezuela C.A."
+    },
+    {
+        "id": 188,
+        "code": "AFS",
+        "name": "Arcata Flying Service"
+    },
+    {
+        "id": 189,
+        "code": "AGA",
+        "name": "Air Cargo America Inc."
+    },
+    {
+        "id": 190,
+        "code": "AGQ",
+        "name": "Argo S. A."
+    },
+    {
+        "id": 191,
+        "code": "AHA",
+        "name": "Air Alpha"
+    },
+    {
+        "id": 192,
+        "code": "AHC",
+        "name": "Air Hawaii"
+    },
+    {
+        "id": 193,
+        "code": "AHQ",
+        "name": "Air National"
+    },
+    {
+        "id": 194,
+        "code": "AI",
+        "name": "National Aviation Company of India Limited d/b/a Air India"
+    },
+    {
+        "id": 195,
+        "code": "AIA",
+        "name": "All Island Air"
+    },
+    {
+        "id": 196,
+        "code": "AIC",
+        "name": "Air Caribbean"
+    },
+    {
+        "id": 197,
+        "code": "AIE",
+        "name": "Air Express Inc."
+    },
+    {
+        "id": 198,
+        "code": "AIG",
+        "name": "Airgo Inc."
+    },
+    {
+        "id": 199,
+        "code": "AIK",
+        "name": "Air Ketchum Idaho Inc."
+    },
+    {
+        "id": 200,
+        "code": "AIM",
+        "name": "Air Mont. Inc."
+    },
+    {
+        "id": 201,
+        "code": "AIN",
+        "name": "Air Indiana"
+    },
+    {
+        "id": 202,
+        "code": "AIQ",
+        "name": "Norontair"
+    },
+    {
+        "id": 203,
+        "code": "AIT",
+        "name": "Airways International"
+    },
+    {
+        "id": 204,
+        "code": "AIY",
+        "name": "Alliance Air"
+    },
+    {
+        "id": 205,
+        "code": "AJ",
+        "name": "Air Micronesia Inc."
+    },
+    {
+        "id": 206,
+        "code": "AJQ",
+        "name": "Aerodynamics Inc."
+    },
+    {
+        "id": 207,
+        "code": "AKQ",
+        "name": "Airmark Airlines Inc."
+    },
+    {
+        "id": 208,
+        "code": "AL",
+        "name": "Skyway Airlines"
+    },
+    {
+        "id": 209,
+        "code": "ALD",
+        "name": "Allied Airlines"
+    },
+    {
+        "id": 210,
+        "code": "ALE",
+        "name": "Air-Lift Associates Inc."
+    },
+    {
+        "id": 211,
+        "code": "ALI",
+        "name": "Brandt Air"
+    },
+    {
+        "id": 212,
+        "code": "ALK",
+        "name": "Air Link Airways"
+    },
+    {
+        "id": 213,
+        "code": "ALL",
+        "name": "All Seasons Air Pacific"
+    },
+    {
+        "id": 214,
+        "code": "ALQ",
+        "name": "Alberta Northern Airlines"
+    },
+    {
+        "id": 215,
+        "code": "ALS",
+        "name": "Air L.A."
+    },
+    {
+        "id": 216,
+        "code": "ALT",
+        "name": "Altus Airlines"
+    },
+    {
+        "id": 217,
+        "code": "ALU",
+        "name": "Aleutian Air"
+    },
+    {
+        "id": 218,
+        "code": "ALX",
+        "name": "Atlanta Express"
+    },
+    {
+        "id": 219,
+        "code": "AM",
+        "name": "Aeromexico"
+    },
+    {
+        "id": 220,
+        "code": "AMA",
+        "name": "North American Airlines Inc."
+    },
+    {
+        "id": 221,
+        "code": "AME",
+        "name": "Americair Inc."
+    },
+    {
+        "id": 222,
+        "code": "AMI",
+        "name": "American Inter-Island Inc."
+    },
+    {
+        "id": 223,
+        "code": "AMQ",
+        "name": "Ameristar Air Cargo"
+    },
+    {
+        "id": 224,
+        "code": "AMR",
+        "name": "AvAir"
+    },
+    {
+        "id": 225,
+        "code": "AMT",
+        "name": "American Air Transport"
+    },
+    {
+        "id": 226,
+        "code": "ANB",
+        "name": "Air Nebraska Inc."
+    },
+    {
+        "id": 227,
+        "code": "ANC",
+        "name": "Atlantic Air"
+    },
+    {
+        "id": 228,
+        "code": "AND",
+        "name": "Southcentral Air Inc."
+    },
+    {
+        "id": 229,
+        "code": "ANI",
+        "name": "Dash Air Corporation"
+    },
+    {
+        "id": 230,
+        "code": "ANM",
+        "name": "Airways Of New Mexico Inc."
+    },
+    {
+        "id": 231,
+        "code": "ANO",
+        "name": "Metro Air Northeast Vermont"
+    },
+    {
+        "id": 232,
+        "code": "ANT",
+        "name": "Air North/Nenana"
+    },
+    {
+        "id": 233,
+        "code": "AO",
+        "name": "Aviacion Y Comercio S.A."
+    },
+    {
+        "id": 234,
+        "code": "AOI",
+        "name": "Trans New York"
+    },
+    {
+        "id": 235,
+        "code": "AON",
+        "name": "Action Airlines"
+    },
+    {
+        "id": 236,
+        "code": "AOQ",
+        "name": "Aerovias S.A."
+    },
+    {
+        "id": 237,
+        "code": "AOR",
+        "name": "Air New Orleans"
+    },
+    {
+        "id": 238,
+        "code": "APE",
+        "name": "Air Cape"
+    },
+    {
+        "id": 239,
+        "code": "APH",
+        "name": "Alpha Air"
+    },
+    {
+        "id": 240,
+        "code": "API",
+        "name": "Arizona Pacific Inc."
+    },
+    {
+        "id": 241,
+        "code": "APL",
+        "name": "Appalachian Flying Service"
+    },
+    {
+        "id": 242,
+        "code": "APN",
+        "name": "Aspen Airways Inc."
+    },
+    {
+        "id": 243,
+        "code": "APQ",
+        "name": "Alas De Transporte International"
+    },
+    {
+        "id": 244,
+        "code": "APS",
+        "name": "Air Spirit Inc."
+    },
+    {
+        "id": 245,
+        "code": "APY",
+        "name": "Air Polynesia Inc."
+    },
+    {
+        "id": 246,
+        "code": "AQQ",
+        "name": "Air Charter (Safa)"
+    },
+    {
+        "id": 247,
+        "code": "AR",
+        "name": "Aerolineas Argentinas"
+    },
+    {
+        "id": 248,
+        "code": "ARA",
+        "name": "Air Resorts Airlines"
+    },
+    {
+        "id": 249,
+        "code": "ARB",
+        "name": "Air Caribe International"
+    },
+    {
+        "id": 250,
+        "code": "ARD",
+        "name": "Airlift International"
+    },
+    {
+        "id": 251,
+        "code": "ARI",
+        "name": "Arizona Aero Corp."
+    },
+    {
+        "id": 252,
+        "code": "ARM",
+        "name": "Airmarc Airlines Inc."
+    },
+    {
+        "id": 253,
+        "code": "ARN",
+        "name": "Arnold Aviation"
+    },
+    {
+        "id": 254,
+        "code": "ARO",
+        "name": "Air Oregon"
+    },
+    {
+        "id": 255,
+        "code": "ARP",
+        "name": "Airspur Helicopters Inc."
+    },
+    {
+        "id": 256,
+        "code": "ARQ",
+        "name": "Aerovias Colombianas Arca"
+    },
+    {
+        "id": 257,
+        "code": "ARR",
+        "name": "Arrowhead Airways Inc."
+    },
+    {
+        "id": 258,
+        "code": "ARS",
+        "name": "Air Sedona"
+    },
+    {
+        "id": 259,
+        "code": "ARZ",
+        "name": "Arizona Airways"
+    },
+    {
+        "id": 260,
+        "code": "AS",
+        "name": "Alaska Airlines Inc."
+    },
+    {
+        "id": 261,
+        "code": "ASC",
+        "name": "Air South Inc."
+    },
+    {
+        "id": 262,
+        "code": "ASD",
+        "name": "Amistad Airlines"
+    },
+    {
+        "id": 263,
+        "code": "ASH",
+        "name": "Air South"
+    },
+    {
+        "id": 264,
+        "code": "ASI",
+        "name": "Alpine Air Services Inc."
+    },
+    {
+        "id": 265,
+        "code": "ASN",
+        "name": "Air Casino"
+    },
+    {
+        "id": 266,
+        "code": "ASP",
+        "name": "Asap Air Inc."
+    },
+    {
+        "id": 267,
+        "code": "ASQ",
+        "name": "Aerosur (1)"
+    },
+    {
+        "id": 268,
+        "code": "ASR",
+        "name": "Astor Air"
+    },
+    {
+        "id": 269,
+        "code": "AST",
+        "name": "Astro Airways"
+    },
+    {
+        "id": 270,
+        "code": "ASU",
+        "name": "Air South (1)"
+    },
+    {
+        "id": 271,
+        "code": "ASW",
+        "name": "Sunrise Airlines Inc."
+    },
+    {
+        "id": 272,
+        "code": "AT",
+        "name": "Royal Air Maroc"
+    },
+    {
+        "id": 273,
+        "code": "ATH",
+        "name": "Air Southeast"
+    },
+    {
+        "id": 274,
+        "code": "ATN",
+        "name": "Air Atlantic Airlines Inc."
+    },
+    {
+        "id": 275,
+        "code": "ATO",
+        "name": "Pacific National Airways"
+    },
+    {
+        "id": 276,
+        "code": "ATQ",
+        "name": "Aero Tranportes Panamenos"
+    },
+    {
+        "id": 277,
+        "code": "ATS",
+        "name": "Atlantis Airlines Inc."
+    },
+    {
+        "id": 278,
+        "code": "ATT",
+        "name": "Aerotransit Inc."
+    },
+    {
+        "id": 279,
+        "code": "ATX",
+        "name": "Air Carolina"
+    },
+    {
+        "id": 280,
+        "code": "AUX",
+        "name": "Austin Express Inc."
+    },
+    {
+        "id": 281,
+        "code": "AV",
+        "name": "Aerovias Nacl De Colombia"
+    },
+    {
+        "id": 282,
+        "code": "AVA",
+        "name": "Air Vectors Airways"
+    },
+    {
+        "id": 283,
+        "code": "AVC",
+        "name": "Av Center Inc."
+    },
+    {
+        "id": 284,
+        "code": "AVG",
+        "name": "Airvantage"
+    },
+    {
+        "id": 285,
+        "code": "AVI",
+        "name": "Aero Virgin Islands Corp."
+    },
+    {
+        "id": 286,
+        "code": "AVL",
+        "name": "Aviation Sales"
+    },
+    {
+        "id": 287,
+        "code": "AVQ",
+        "name": "Aero Laguna S.A. De C.V."
+    },
+    {
+        "id": 288,
+        "code": "AVR",
+        "name": "Air Vermont Inc."
+    },
+    {
+        "id": 289,
+        "code": "AVS",
+        "name": "Aviation Services"
+    },
+    {
+        "id": 290,
+        "code": "AVZ",
+        "name": "Southern Jersey Airways"
+    },
+    {
+        "id": 291,
+        "code": "AWA",
+        "name": "Air West Airlines"
+    },
+    {
+        "id": 292,
+        "code": "AWQ",
+        "name": "Aermediterranea S.P.A."
+    },
+    {
+        "id": 293,
+        "code": "AX",
+        "name": "Trans States Airlines"
+    },
+    {
+        "id": 294,
+        "code": "AXQ",
+        "name": "Aeron International Airlines Inc."
+    },
+    {
+        "id": 295,
+        "code": "AY",
+        "name": "Finnair Oy"
+    },
+    {
+        "id": 296,
+        "code": "AYQ",
+        "name": "Aerodan S.A. De C.V."
+    },
+    {
+        "id": 297,
+        "code": "AZ",
+        "name": "Compagnia Aerea Italiana"
+    },
+    {
+        "id": 298,
+        "code": "AZP",
+        "name": "Arizona Pacific Airways"
+    },
+    {
+        "id": 299,
+        "code": "AZQ",
+        "name": "Anglo Airlines Ltd."
+    },
+    {
+        "id": 300,
+        "code": "B6",
+        "name": "JetBlue Airways"
+    },
+    {
+        "id": 301,
+        "code": "BA",
+        "name": "British Airways Plc"
+    },
+    {
+        "id": 302,
+        "code": "BAA",
+        "name": "Aero International Airlines"
+    },
+    {
+        "id": 303,
+        "code": "BAC",
+        "name": "Business Aircraft Corp."
+    },
+    {
+        "id": 304,
+        "code": "BAH",
+        "name": "Brennan & Hargreaves Inc."
+    },
+    {
+        "id": 305,
+        "code": "BAK",
+        "name": "Bankair Inc."
+    },
+    {
+        "id": 306,
+        "code": "BAN",
+        "name": "Bangor International Air"
+    },
+    {
+        "id": 307,
+        "code": "BAQ",
+        "name": "Aero Rentas De Coahuila S.A. De C.V."
+    },
+    {
+        "id": 308,
+        "code": "BAR",
+        "name": "Bard-Air Corp."
+    },
+    {
+        "id": 309,
+        "code": "BAT",
+        "name": "West Penn Commuter"
+    },
+    {
+        "id": 310,
+        "code": "BAY",
+        "name": "Burlington Aeroplane Co."
+    },
+    {
+        "id": 311,
+        "code": "BBQ",
+        "name": "Balair Ag"
+    },
+    {
+        "id": 312,
+        "code": "BC",
+        "name": "Skymark Airlines Inc."
+    },
+    {
+        "id": 313,
+        "code": "BCA",
+        "name": "Baja Cortez Airlines"
+    },
+    {
+        "id": 314,
+        "code": "BCQ",
+        "name": "Bradley Air Services Ltd."
+    },
+    {
+        "id": 315,
+        "code": "BD",
+        "name": "British Midland Airways Ltd."
+    },
+    {
+        "id": 316,
+        "code": "BDE",
+        "name": "Jet Express"
+    },
+    {
+        "id": 317,
+        "code": "BDQ",
+        "name": "Aerotaxis De Aguascalientes S.A. De C.V."
+    },
+    {
+        "id": 318,
+        "code": "BE",
+        "name": "Braniff International Airlines Inc."
+    },
+    {
+        "id": 319,
+        "code": "BEA",
+        "name": "Business Express Airlines"
+    },
+    {
+        "id": 320,
+        "code": "BEN",
+        "name": "Bennington Aviation Inc."
+    },
+    {
+        "id": 321,
+        "code": "BEQ",
+        "name": "Air Belgium"
+    },
+    {
+        "id": 322,
+        "code": "BES",
+        "name": "Aeroservices Executive"
+    },
+    {
+        "id": 323,
+        "code": "BEY",
+        "name": "Beyer Aviation"
+    },
+    {
+        "id": 324,
+        "code": "BF",
+        "name": "Markair Inc."
+    },
+    {
+        "id": 325,
+        "code": "BFG",
+        "name": "Million Air"
+    },
+    {
+        "id": 326,
+        "code": "BFQ",
+        "name": "Buffalo Airways Inc."
+    },
+    {
+        "id": 327,
+        "code": "BG",
+        "name": "Biman Bangladesh Airlines"
+    },
+    {
+        "id": 328,
+        "code": "BGQ",
+        "name": "Airbus Transport Internat''l"
+    },
+    {
+        "id": 329,
+        "code": "BHK",
+        "name": "Blackhawk Airways Inc."
+    },
+    {
+        "id": 330,
+        "code": "BHO",
+        "name": "Bighorn Airways Inc."
+    },
+    {
+        "id": 331,
+        "code": "BHQ",
+        "name": "Turks Air Ltd. (1)"
+    },
+    {
+        "id": 332,
+        "code": "BIA",
+        "name": "Big Island Air"
+    },
+    {
+        "id": 333,
+        "code": "BIQ",
+        "name": "Servicios Aeronauticos Z S.A. De C.V."
+    },
+    {
+        "id": 334,
+        "code": "BIR",
+        "name": "Birchwood Air Service"
+    },
+    {
+        "id": 335,
+        "code": "BJQ",
+        "name": "Taxirey S.A. De C.V."
+    },
+    {
+        "id": 336,
+        "code": "BLQ",
+        "name": "Air Bvi Limited"
+    },
+    {
+        "id": 337,
+        "code": "BM",
+        "name": "Belize Air International Ltd."
+    },
+    {
+        "id": 338,
+        "code": "BMT",
+        "name": "Bremerton Aviation Inc."
+    },
+    {
+        "id": 339,
+        "code": "BN",
+        "name": "Britannia Airways GmbH"
+    },
+    {
+        "id": 340,
+        "code": "BN (1)",
+        "name": "Braniff Inc."
+    },
+    {
+        "id": 341,
+        "code": "BNQ",
+        "name": "NetJets Large Aircraft Company L.L.C."
+    },
+    {
+        "id": 342,
+        "code": "BOA",
+        "name": "Boise Air Service"
+    },
+    {
+        "id": 343,
+        "code": "BOI",
+        "name": "Bo-S-Aire Airlines Inc."
+    },
+    {
+        "id": 344,
+        "code": "BOQ",
+        "name": "Transp. Aereos Bolivianos"
+    },
+    {
+        "id": 345,
+        "code": "BQ",
+        "name": "Aeromar C. Por A."
+    },
+    {
+        "id": 346,
+        "code": "BR",
+        "name": "Eva Airways Corporation"
+    },
+    {
+        "id": 347,
+        "code": "BR (1)",
+        "name": "Cal Air International Ltd."
+    },
+    {
+        "id": 348,
+        "code": "BRK",
+        "name": "Barken International"
+    },
+    {
+        "id": 349,
+        "code": "BRO",
+        "name": "Brower Airways Inc."
+    },
+    {
+        "id": 350,
+        "code": "BRW",
+        "name": "Barrow Air"
+    },
+    {
+        "id": 351,
+        "code": "BTQ",
+        "name": "Brasair Transportes Aereos"
+    },
+    {
+        "id": 352,
+        "code": "BUH",
+        "name": "Business Helicopters"
+    },
+    {
+        "id": 353,
+        "code": "BUQ",
+        "name": "Wrangler Aviation Inc."
+    },
+    {
+        "id": 354,
+        "code": "BUQ (1)",
+        "name": "Blue Bell Inc."
+    },
+    {
+        "id": 355,
+        "code": "BUR",
+        "name": "Burlington Airways Inc."
+    },
+    {
+        "id": 356,
+        "code": "BW",
+        "name": "Caribbean Airlines Limited"
+    },
+    {
+        "id": 357,
+        "code": "BXQ",
+        "name": "Spantax S. A."
+    },
+    {
+        "id": 358,
+        "code": "BY",
+        "name": "Britannia Airways Ltd."
+    },
+    {
+        "id": 359,
+        "code": "BYA",
+        "name": "Bay Air"
+    },
+    {
+        "id": 360,
+        "code": "BZQ",
+        "name": "Abaco Air, Ltd."
+    },
+    {
+        "id": 361,
+        "code": "C5",
+        "name": "Commutair Aka Champlain Enterprises, Inc."
+    },
+    {
+        "id": 362,
+        "code": "C6",
+        "name": "Canjet Airlines"
+    },
+    {
+        "id": 363,
+        "code": "C8",
+        "name": "Cargolux Italia SpA"
+    },
+    {
+        "id": 364,
+        "code": "C8 (1)",
+        "name": "Chicago Express Airlines"
+    },
+    {
+        "id": 365,
+        "code": "CA",
+        "name": "Air China"
+    },
+    {
+        "id": 366,
+        "code": "CAC",
+        "name": "Coleman Air Transport"
+    },
+    {
+        "id": 367,
+        "code": "CAF",
+        "name": "California Seaboard"
+    },
+    {
+        "id": 368,
+        "code": "CAI",
+        "name": "Crawford Aviation Inc."
+    },
+    {
+        "id": 369,
+        "code": "CAM",
+        "name": "C & M Airlines"
+    },
+    {
+        "id": 370,
+        "code": "CAP",
+        "name": "Metro Air Northeast N Y"
+    },
+    {
+        "id": 371,
+        "code": "CAQ",
+        "name": "Challenge Air Luftverkehrs GmbH"
+    },
+    {
+        "id": 372,
+        "code": "CAT",
+        "name": "Catalina Airlines Inc."
+    },
+    {
+        "id": 373,
+        "code": "CAV",
+        "name": "Air Virginia"
+    },
+    {
+        "id": 374,
+        "code": "CAZ",
+        "name": "CAT Aviation"
+    },
+    {
+        "id": 375,
+        "code": "CB",
+        "name": "Air One Inc."
+    },
+    {
+        "id": 376,
+        "code": "CBA",
+        "name": "Carriba Air Inc."
+    },
+    {
+        "id": 377,
+        "code": "CC",
+        "name": "Air Atlanta Icelandic"
+    },
+    {
+        "id": 378,
+        "code": "CC (1)",
+        "name": "Air Atlanta Inc."
+    },
+    {
+        "id": 379,
+        "code": "CCA",
+        "name": "Cityhop"
+    },
+    {
+        "id": 380,
+        "code": "CCO",
+        "name": "Chester County Aviation"
+    },
+    {
+        "id": 381,
+        "code": "CDQ",
+        "name": "Kitty Hawk International"
+    },
+    {
+        "id": 382,
+        "code": "CEN",
+        "name": "Cen-Tex Airlines Inc."
+    },
+    {
+        "id": 383,
+        "code": "CEQ",
+        "name": "All Canada Express"
+    },
+    {
+        "id": 384,
+        "code": "CET",
+        "name": "Century Airlines (Cal)"
+    },
+    {
+        "id": 385,
+        "code": "CF",
+        "name": "Compan. De Aviacion Faucett"
+    },
+    {
+        "id": 386,
+        "code": "CGA",
+        "name": "Chicago Airlines"
+    },
+    {
+        "id": 387,
+        "code": "CGL",
+        "name": "Viking International Airlines Inc."
+    },
+    {
+        "id": 388,
+        "code": "CGO",
+        "name": "Chicago Air Taxi"
+    },
+    {
+        "id": 389,
+        "code": "CH",
+        "name": "Bemidji Airlines"
+    },
+    {
+        "id": 390,
+        "code": "CHD",
+        "name": "Chandler Flyer"
+    },
+    {
+        "id": 391,
+        "code": "CHE",
+        "name": "Charter Airlines"
+    },
+    {
+        "id": 392,
+        "code": "CHF",
+        "name": "Hammonds Commuter Air Serv."
+    },
+    {
+        "id": 393,
+        "code": "CHI",
+        "name": "Chitina Air Service"
+    },
+    {
+        "id": 394,
+        "code": "CHL",
+        "name": "Channel Flying Inc."
+    },
+    {
+        "id": 395,
+        "code": "CHO",
+        "name": "Choi Aviation Inc."
+    },
+    {
+        "id": 396,
+        "code": "CHS",
+        "name": "Christman Air System"
+    },
+    {
+        "id": 397,
+        "code": "CHT",
+        "name": "Charter One"
+    },
+    {
+        "id": 398,
+        "code": "CI",
+        "name": "China Airlines Ltd."
+    },
+    {
+        "id": 399,
+        "code": "CIQ",
+        "name": "A/S Conair"
+    },
+    {
+        "id": 400,
+        "code": "CIS",
+        "name": "Cal Sierra Airlines"
+    },
+    {
+        "id": 401,
+        "code": "CJ",
+        "name": "Colgan Airways Inc."
+    },
+    {
+        "id": 402,
+        "code": "CK",
+        "name": "China Cargo Airline"
+    },
+    {
+        "id": 403,
+        "code": "CKI",
+        "name": "Inlet Airlines"
+    },
+    {
+        "id": 404,
+        "code": "CL",
+        "name": "Capitol International Inc."
+    },
+    {
+        "id": 405,
+        "code": "CLB",
+        "name": "Columbia Pacific Airlines"
+    },
+    {
+        "id": 406,
+        "code": "CLD",
+        "name": "Hawaii Pacific Helicopters"
+    },
+    {
+        "id": 407,
+        "code": "CLF",
+        "name": "California Air Shuttle"
+    },
+    {
+        "id": 408,
+        "code": "CLQ",
+        "name": "Aero Transcolombiana"
+    },
+    {
+        "id": 409,
+        "code": "CM",
+        "name": "Compania Panamena (Copa)"
+    },
+    {
+        "id": 410,
+        "code": "CMB",
+        "name": "Combs Airways Inc."
+    },
+    {
+        "id": 411,
+        "code": "CMD",
+        "name": "Command Airways Inc."
+    },
+    {
+        "id": 412,
+        "code": "CMQ",
+        "name": "Servicio De Carga Aerea Sa"
+    },
+    {
+        "id": 413,
+        "code": "CMR",
+        "name": "Commuter Airlines (Ca)"
+    },
+    {
+        "id": 414,
+        "code": "CNN",
+        "name": "Centennial Airlines"
+    },
+    {
+        "id": 415,
+        "code": "CO",
+        "name": "Continental Air Lines Inc."
+    },
+    {
+        "id": 416,
+        "code": "COB",
+        "name": "Cotton Belt Aviation Inc."
+    },
+    {
+        "id": 417,
+        "code": "COC",
+        "name": "Cochise Airlines Inc."
+    },
+    {
+        "id": 418,
+        "code": "COK",
+        "name": "Coker Aviation Inc."
+    },
+    {
+        "id": 419,
+        "code": "COL",
+        "name": "Presidential Express"
+    },
+    {
+        "id": 420,
+        "code": "COM",
+        "name": "Commutair"
+    },
+    {
+        "id": 421,
+        "code": "COR",
+        "name": "Coral Air Inc."
+    },
+    {
+        "id": 422,
+        "code": "COS",
+        "name": "Cosmopolitan Comm. Airline"
+    },
+    {
+        "id": 423,
+        "code": "COT",
+        "name": "Southeastern Commuter"
+    },
+    {
+        "id": 424,
+        "code": "COU",
+        "name": "Courtesy Air Service Inc."
+    },
+    {
+        "id": 425,
+        "code": "CP",
+        "name": "Compass Airlines"
+    },
+    {
+        "id": 426,
+        "code": "CP (1)",
+        "name": "Canadian Airlines International Ltd."
+    },
+    {
+        "id": 427,
+        "code": "CPA",
+        "name": "Capitol Air Lines"
+    },
+    {
+        "id": 428,
+        "code": "CPC",
+        "name": "Coastal Plains Commuter Inc."
+    },
+    {
+        "id": 429,
+        "code": "CPQ",
+        "name": "Capitol Air Express Inc."
+    },
+    {
+        "id": 430,
+        "code": "CPT",
+        "name": "Capitol Air"
+    },
+    {
+        "id": 431,
+        "code": "CQI",
+        "name": "Conquest Airline Corp."
+    },
+    {
+        "id": 432,
+        "code": "CRA",
+        "name": "Commuter Airlines"
+    },
+    {
+        "id": 433,
+        "code": "CRB",
+        "name": "Caribair"
+    },
+    {
+        "id": 434,
+        "code": "CRE",
+        "name": "Caribbean Express Inc."
+    },
+    {
+        "id": 435,
+        "code": "CRH",
+        "name": "Cresent Medivac"
+    },
+    {
+        "id": 436,
+        "code": "CRN",
+        "name": "Crown Aviaiton Inc."
+    },
+    {
+        "id": 437,
+        "code": "CRO",
+        "name": "Crown Airways Inc."
+    },
+    {
+        "id": 438,
+        "code": "CRP",
+        "name": "Corporate Air"
+    },
+    {
+        "id": 439,
+        "code": "CRT",
+        "name": "Crested Butte Air Service"
+    },
+    {
+        "id": 440,
+        "code": "CRV",
+        "name": "Acropolis Aviation Ltd."
+    },
+    {
+        "id": 441,
+        "code": "CS",
+        "name": "Continental Micronesia"
+    },
+    {
+        "id": 442,
+        "code": "CSA",
+        "name": "Casino Airlines"
+    },
+    {
+        "id": 443,
+        "code": "CSK",
+        "name": "Catskill Airways Inc."
+    },
+    {
+        "id": 444,
+        "code": "CSL",
+        "name": "Central States Air Lines"
+    },
+    {
+        "id": 445,
+        "code": "CSM",
+        "name": "Chisum Flying Service"
+    },
+    {
+        "id": 446,
+        "code": "CSN",
+        "name": "Casino Airlines (1)"
+    },
+    {
+        "id": 447,
+        "code": "CSQ",
+        "name": "Celtic Tech Jet Ltd."
+    },
+    {
+        "id": 448,
+        "code": "CTA",
+        "name": "Century Airlines"
+    },
+    {
+        "id": 449,
+        "code": "CTH",
+        "name": "Cothron Aviation"
+    },
+    {
+        "id": 450,
+        "code": "CTL",
+        "name": "Coastal Air Transport"
+    },
+    {
+        "id": 451,
+        "code": "CTQ",
+        "name": "Custom Air Transport"
+    },
+    {
+        "id": 452,
+        "code": "CTR",
+        "name": "Chartair"
+    },
+    {
+        "id": 453,
+        "code": "CUQ",
+        "name": "Caicos Caribbean Airways"
+    },
+    {
+        "id": 454,
+        "code": "CUS",
+        "name": "Custom Air Service"
+    },
+    {
+        "id": 455,
+        "code": "CV",
+        "name": "Cargolux Airlines International S.A"
+    },
+    {
+        "id": 456,
+        "code": "CVA",
+        "name": "Catalina-Vegas Airlines"
+    },
+    {
+        "id": 457,
+        "code": "CVQ",
+        "name": "Caraven S.A."
+    },
+    {
+        "id": 458,
+        "code": "CW",
+        "name": "Air Marshall Islands Inc."
+    },
+    {
+        "id": 459,
+        "code": "CWQ",
+        "name": "Canadian Aviation Express"
+    },
+    {
+        "id": 460,
+        "code": "CX",
+        "name": "Cathay Pacific Airways Ltd."
+    },
+    {
+        "id": 461,
+        "code": "CYQ",
+        "name": "Corse Air International"
+    },
+    {
+        "id": 462,
+        "code": "CZ",
+        "name": "China Southern Airlines"
+    },
+    {
+        "id": 463,
+        "code": "CZ (1)",
+        "name": "Cascade Airways Inc."
+    },
+    {
+        "id": 464,
+        "code": "CZQ",
+        "name": "Aviation Concepts"
+    },
+    {
+        "id": 465,
+        "code": "DA",
+        "name": "Dan Air Services"
+    },
+    {
+        "id": 466,
+        "code": "DAN",
+        "name": "Danbury Airlines"
+    },
+    {
+        "id": 467,
+        "code": "DAU",
+        "name": "Dauphin Island Airways"
+    },
+    {
+        "id": 468,
+        "code": "DC",
+        "name": "Caribbean Air Cargo Co Ltd."
+    },
+    {
+        "id": 469,
+        "code": "DE",
+        "name": "Condor Flugdienst"
+    },
+    {
+        "id": 470,
+        "code": "DEA",
+        "name": "Downeast Airlines Inc."
+    },
+    {
+        "id": 471,
+        "code": "DEC",
+        "name": "Decatur Aviation"
+    },
+    {
+        "id": 472,
+        "code": "DFS",
+        "name": "Downeast Flying Service"
+    },
+    {
+        "id": 473,
+        "code": "DH",
+        "name": "Independence Air"
+    },
+    {
+        "id": 474,
+        "code": "DH (1)",
+        "name": "Discovery Airways Inc."
+    },
+    {
+        "id": 475,
+        "code": "DHL",
+        "name": "DHL Airlines Inc."
+    },
+    {
+        "id": 476,
+        "code": "DHQ",
+        "name": "DHL Aero Expresso"
+    },
+    {
+        "id": 477,
+        "code": "DIA",
+        "name": "Drummond Island Air"
+    },
+    {
+        "id": 478,
+        "code": "DIC",
+        "name": "Dickman Aviation Services"
+    },
+    {
+        "id": 479,
+        "code": "DIR",
+        "name": "Northern Star"
+    },
+    {
+        "id": 480,
+        "code": "DL",
+        "name": "Delta Air Lines Inc."
+    },
+    {
+        "id": 481,
+        "code": "DM",
+        "name": "Maersk Air I/S"
+    },
+    {
+        "id": 482,
+        "code": "DO",
+        "name": "Compania Dominicana De Avia"
+    },
+    {
+        "id": 483,
+        "code": "DOL",
+        "name": "Dolphin Airways Inc."
+    },
+    {
+        "id": 484,
+        "code": "DOQ",
+        "name": "Aerolineas Dominicanas S A"
+    },
+    {
+        "id": 485,
+        "code": "DPA",
+        "name": "Desert Pacific Airways"
+    },
+    {
+        "id": 486,
+        "code": "DPI",
+        "name": "Desert Pacific Airlines Inc."
+    },
+    {
+        "id": 487,
+        "code": "DQQ",
+        "name": "Caribwest Airways Ltd."
+    },
+    {
+        "id": 488,
+        "code": "DSA",
+        "name": "Desert Sun Airlines"
+    },
+    {
+        "id": 489,
+        "code": "DST",
+        "name": "Desert Airlines"
+    },
+    {
+        "id": 490,
+        "code": "DUL",
+        "name": "Dulles Express"
+    },
+    {
+        "id": 491,
+        "code": "DUZ",
+        "name": "Summit Airlines Inc."
+    },
+    {
+        "id": 492,
+        "code": "DVO",
+        "name": "Devoe Airlines"
+    },
+    {
+        "id": 493,
+        "code": "DWN",
+        "name": "Dawn Air"
+    },
+    {
+        "id": 494,
+        "code": "DXA",
+        "name": "Dolphin Express"
+    },
+    {
+        "id": 495,
+        "code": "DY",
+        "name": "Norwegian Air Shuttle ASA"
+    },
+    {
+        "id": 496,
+        "code": "E0",
+        "name": "EOS Airlines, Inc."
+    },
+    {
+        "id": 497,
+        "code": "E7",
+        "name": "Estafeta Carga Aereas"
+    },
+    {
+        "id": 498,
+        "code": "E72",
+        "name": "European Aviation Air Charter"
+    },
+    {
+        "id": 499,
+        "code": "E8",
+        "name": "USAfrica Airways Inc."
+    },
+    {
+        "id": 500,
+        "code": "E9",
+        "name": "Boston-Maine Airways"
+    },
+    {
+        "id": 501,
+        "code": "EA",
+        "name": "Eastern Air Lines Inc."
+    },
+    {
+        "id": 502,
+        "code": "EAI",
+        "name": "Executive Aviation Inc."
+    },
+    {
+        "id": 503,
+        "code": "EAQ",
+        "name": "Executive Airlines, SL"
+    },
+    {
+        "id": 504,
+        "code": "EAS",
+        "name": "Eastern Caribbean Airways"
+    },
+    {
+        "id": 505,
+        "code": "EAT",
+        "name": "Eastman Airways Inc."
+    },
+    {
+        "id": 506,
+        "code": "EBQ",
+        "name": "Execaire Aviation Ltd."
+    },
+    {
+        "id": 507,
+        "code": "ECA",
+        "name": "Eagle Airlines (1)"
+    },
+    {
+        "id": 508,
+        "code": "ECI",
+        "name": "Eastern Carolina Aviation"
+    },
+    {
+        "id": 509,
+        "code": "ECL",
+        "name": "Eclipse Airlines"
+    },
+    {
+        "id": 510,
+        "code": "ECQ",
+        "name": "Trans American Charter"
+    },
+    {
+        "id": 511,
+        "code": "ECR",
+        "name": "East Coast Airways"
+    },
+    {
+        "id": 512,
+        "code": "ED",
+        "name": "Andes"
+    },
+    {
+        "id": 513,
+        "code": "EDE",
+        "name": "Ede Aire"
+    },
+    {
+        "id": 514,
+        "code": "EET",
+        "name": "Exec Express II"
+    },
+    {
+        "id": 515,
+        "code": "EEX",
+        "name": "Exec Express"
+    },
+    {
+        "id": 516,
+        "code": "EEZ",
+        "name": "Eagle Aviation Inc."
+    },
+    {
+        "id": 517,
+        "code": "EFA",
+        "name": "Executive Four Winds"
+    },
+    {
+        "id": 518,
+        "code": "EFQ",
+        "name": "Trans Europ. Airways France"
+    },
+    {
+        "id": 519,
+        "code": "EGA",
+        "name": "Eagle Airline"
+    },
+    {
+        "id": 520,
+        "code": "EGJ",
+        "name": "Eagle Jet Charter"
+    },
+    {
+        "id": 521,
+        "code": "EGL",
+        "name": "Eagle Commuter Airlines Inc."
+    },
+    {
+        "id": 522,
+        "code": "EH",
+        "name": "Saeta Airlines"
+    },
+    {
+        "id": 523,
+        "code": "EHA",
+        "name": "East Hampton Aire Inc."
+    },
+    {
+        "id": 524,
+        "code": "EI",
+        "name": "Aer Lingus Plc"
+    },
+    {
+        "id": 525,
+        "code": "EIA",
+        "name": "East. Indiana Aviation Sale"
+    },
+    {
+        "id": 526,
+        "code": "EJQ",
+        "name": "Aeroejecutivos C.A."
+    },
+    {
+        "id": 527,
+        "code": "EK",
+        "name": "Emirates"
+    },
+    {
+        "id": 528,
+        "code": "EKA",
+        "name": "Air Pacific Inc."
+    },
+    {
+        "id": 529,
+        "code": "ELL",
+        "name": "Ellis Air Taxi Inc."
+    },
+    {
+        "id": 530,
+        "code": "EM",
+        "name": "Empire Airlines Inc."
+    },
+    {
+        "id": 531,
+        "code": "EMA",
+        "name": "Emerald Airlines"
+    },
+    {
+        "id": 532,
+        "code": "EME",
+        "name": "Metro Express"
+    },
+    {
+        "id": 533,
+        "code": "EMP",
+        "name": "Empire Airlines Inc. (2)"
+    },
+    {
+        "id": 534,
+        "code": "ENT",
+        "name": "Enterprise Airlines Inc."
+    },
+    {
+        "id": 535,
+        "code": "EOQ",
+        "name": "Aeroservicios Ecuatorianos"
+    },
+    {
+        "id": 536,
+        "code": "EP",
+        "name": "All Star Airlines Inc."
+    },
+    {
+        "id": 537,
+        "code": "ER",
+        "name": "Astar USA, LLC"
+    },
+    {
+        "id": 538,
+        "code": "ERI",
+        "name": "Erie Airways Inc."
+    },
+    {
+        "id": 539,
+        "code": "ERO",
+        "name": "Empire Aero Service"
+    },
+    {
+        "id": 540,
+        "code": "ERQ",
+        "name": "Aero Trades (Western) Ltd."
+    },
+    {
+        "id": 541,
+        "code": "ESQ",
+        "name": "Seagreen Air Transport"
+    },
+    {
+        "id": 542,
+        "code": "ET",
+        "name": "Ethiopian Airlines"
+    },
+    {
+        "id": 543,
+        "code": "EU",
+        "name": "Ecuatoriana De Aviacion"
+    },
+    {
+        "id": 544,
+        "code": "EUQ",
+        "name": "Air Atlanta Europe"
+    },
+    {
+        "id": 545,
+        "code": "EV",
+        "name": "ExpressJet Airlines Inc."
+    },
+    {
+        "id": 546,
+        "code": "EVA",
+        "name": "Evanston Aviation"
+    },
+    {
+        "id": 547,
+        "code": "EWA",
+        "name": "Rio Grande Air"
+    },
+    {
+        "id": 548,
+        "code": "EXA",
+        "name": "Columbia Pacific Airlines (1)"
+    },
+    {
+        "id": 549,
+        "code": "EXC",
+        "name": "Hapag-Lloyd Executive GmbH"
+    },
+    {
+        "id": 550,
+        "code": "EXC (1)",
+        "name": "Executive Charter"
+    },
+    {
+        "id": 551,
+        "code": "EXP",
+        "name": "Express Airlines II"
+    },
+    {
+        "id": 552,
+        "code": "EXQ",
+        "name": "Export Air Del Peru S.A."
+    },
+    {
+        "id": 553,
+        "code": "EXR",
+        "name": "Executive Transport"
+    },
+    {
+        "id": 554,
+        "code": "EY",
+        "name": "Etihad Airways"
+    },
+    {
+        "id": 555,
+        "code": "EZ",
+        "name": "Evergreen International Inc."
+    },
+    {
+        "id": 556,
+        "code": "F2",
+        "name": "Omega Air Holdings d/b/a Focus Air"
+    },
+    {
+        "id": 557,
+        "code": "F8",
+        "name": "Freedom Airlines d/b/a HP Expr"
+    },
+    {
+        "id": 558,
+        "code": "F9",
+        "name": "Frontier Airlines Inc."
+    },
+    {
+        "id": 559,
+        "code": "FAA",
+        "name": "Falwell Aviation Inc."
+    },
+    {
+        "id": 560,
+        "code": "FAC",
+        "name": "Falcon Airways Inc."
+    },
+    {
+        "id": 561,
+        "code": "FAQ",
+        "name": "Fast Air Carrier Ltd. (1)"
+    },
+    {
+        "id": 562,
+        "code": "FAR",
+        "name": "Federal Armored Service Inc."
+    },
+    {
+        "id": 563,
+        "code": "FB",
+        "name": "Translift Airways Limited"
+    },
+    {
+        "id": 564,
+        "code": "FBI",
+        "name": "Young Flying Service"
+    },
+    {
+        "id": 565,
+        "code": "FCA",
+        "name": "Southern Airlines Inc."
+    },
+    {
+        "id": 566,
+        "code": "FCQ",
+        "name": "Falcon Air Express"
+    },
+    {
+        "id": 567,
+        "code": "FD",
+        "name": "Air Puerto Rico Airlines"
+    },
+    {
+        "id": 568,
+        "code": "FDA",
+        "name": "Florida Airlines Inc."
+    },
+    {
+        "id": 569,
+        "code": "FDM",
+        "name": "Freedom Airlines Inc."
+    },
+    {
+        "id": 570,
+        "code": "FDQ",
+        "name": "Great American Airways"
+    },
+    {
+        "id": 571,
+        "code": "FE",
+        "name": "Primaris Airlines Inc."
+    },
+    {
+        "id": 572,
+        "code": "FF",
+        "name": "Tower Air Inc."
+    },
+    {
+        "id": 573,
+        "code": "FFQ",
+        "name": "Five Star Airlines"
+    },
+    {
+        "id": 574,
+        "code": "FH",
+        "name": "Frontier Horizon Inc."
+    },
+    {
+        "id": 575,
+        "code": "FI",
+        "name": "Icelandair"
+    },
+    {
+        "id": 576,
+        "code": "FJ",
+        "name": "Air Pacific Ltd."
+    },
+    {
+        "id": 577,
+        "code": "FJ (1)",
+        "name": "Air Pacific Ltd. (1)"
+    },
+    {
+        "id": 578,
+        "code": "FL",
+        "name": "AirTran Airways Corporation"
+    },
+    {
+        "id": 579,
+        "code": "FL (1)",
+        "name": "Frontier Airlines Inc. (1)"
+    },
+    {
+        "id": 580,
+        "code": "FLA",
+        "name": "Florida Air"
+    },
+    {
+        "id": 581,
+        "code": "FLM",
+        "name": "Flamenco Airways Inc."
+    },
+    {
+        "id": 582,
+        "code": "FLR",
+        "name": "Flirite Inc."
+    },
+    {
+        "id": 583,
+        "code": "FNQ",
+        "name": "Fine Airlines Inc."
+    },
+    {
+        "id": 584,
+        "code": "FOR",
+        "name": "Ford-Aire Inc."
+    },
+    {
+        "id": 585,
+        "code": "FOS",
+        "name": "Foster Aviation"
+    },
+    {
+        "id": 586,
+        "code": "FP",
+        "name": "TAG Aviation S.A."
+    },
+    {
+        "id": 587,
+        "code": "FQ",
+        "name": "Air Aruba"
+    },
+    {
+        "id": 588,
+        "code": "FRA",
+        "name": "Freedom Air"
+    },
+    {
+        "id": 589,
+        "code": "FRS",
+        "name": "Four Star Aviation"
+    },
+    {
+        "id": 590,
+        "code": "FRT",
+        "name": "Frontier Commuter"
+    },
+    {
+        "id": 591,
+        "code": "FRW",
+        "name": "Farwest Airlines"
+    },
+    {
+        "id": 592,
+        "code": "FS",
+        "name": "Serv De Trans Aereos Fuegui"
+    },
+    {
+        "id": 593,
+        "code": "FSA",
+        "name": "F.S. Air Service"
+    },
+    {
+        "id": 594,
+        "code": "FT",
+        "name": "Flying Tiger Line Inc."
+    },
+    {
+        "id": 595,
+        "code": "FTI",
+        "name": "Southern Airways"
+    },
+    {
+        "id": 596,
+        "code": "FVA",
+        "name": "Skycraft Inc."
+    },
+    {
+        "id": 597,
+        "code": "FW",
+        "name": "Skybus Inc."
+    },
+    {
+        "id": 598,
+        "code": "FWA",
+        "name": "Far West Airlines"
+    },
+    {
+        "id": 599,
+        "code": "FX",
+        "name": "Federal Express Corporation"
+    },
+    {
+        "id": 600,
+        "code": "FYB",
+        "name": "Flying Boat"
+    },
+    {
+        "id": 601,
+        "code": "G3",
+        "name": "Aerochago S.A."
+    },
+    {
+        "id": 602,
+        "code": "G4",
+        "name": "Allegiant Air"
+    },
+    {
+        "id": 603,
+        "code": "G7",
+        "name": "GoJet Airlines, LLC d/b/a United Express"
+    },
+    {
+        "id": 604,
+        "code": "GA",
+        "name": "P.T. Garuda Indonesian Arwy"
+    },
+    {
+        "id": 605,
+        "code": "GAL",
+        "name": "Galena Air Service"
+    },
+    {
+        "id": 606,
+        "code": "GAQ",
+        "name": "Galaxy Airlines Inc."
+    },
+    {
+        "id": 607,
+        "code": "GAS",
+        "name": "General Aviation Inc."
+    },
+    {
+        "id": 608,
+        "code": "GAT",
+        "name": "Gulf Air Taxi"
+    },
+    {
+        "id": 609,
+        "code": "GAV",
+        "name": "Gromer Aviation Inc."
+    },
+    {
+        "id": 610,
+        "code": "GBA",
+        "name": "Central States Airline"
+    },
+    {
+        "id": 611,
+        "code": "GBQ",
+        "name": "G5 Executive Ag"
+    },
+    {
+        "id": 612,
+        "code": "GCA",
+        "name": "Golden Carriage Aire"
+    },
+    {
+        "id": 613,
+        "code": "GCH",
+        "name": "Grand Canyon Helicopters"
+    },
+    {
+        "id": 614,
+        "code": "GCQ",
+        "name": "General Air Cargo"
+    },
+    {
+        "id": 615,
+        "code": "GCS",
+        "name": "Midway Commuter"
+    },
+    {
+        "id": 616,
+        "code": "GD",
+        "name": "Transp. Aereos Ejecutivos"
+    },
+    {
+        "id": 617,
+        "code": "GDW",
+        "name": "Golden West Airlines Inc."
+    },
+    {
+        "id": 618,
+        "code": "GE",
+        "name": "Lufthansa Cargo Airlines"
+    },
+    {
+        "id": 619,
+        "code": "GF",
+        "name": "Gulf Air Company"
+    },
+    {
+        "id": 620,
+        "code": "GF (1)",
+        "name": "Gulf Air Transport Inc."
+    },
+    {
+        "id": 621,
+        "code": "GFC",
+        "name": "Gulf Flite Center"
+    },
+    {
+        "id": 622,
+        "code": "GFQ",
+        "name": "Gulf And Caribbean Cargo"
+    },
+    {
+        "id": 623,
+        "code": "GG",
+        "name": "Cargo 360, Inc."
+    },
+    {
+        "id": 624,
+        "code": "GG (1)",
+        "name": "Tropical Airways Inc."
+    },
+    {
+        "id": 625,
+        "code": "GG (2)",
+        "name": "Grenada Airways Ltd."
+    },
+    {
+        "id": 626,
+        "code": "GH",
+        "name": "Ghana Airways Corporation"
+    },
+    {
+        "id": 627,
+        "code": "GHA",
+        "name": "Green Hills Aviation Ltd."
+    },
+    {
+        "id": 628,
+        "code": "GIQ",
+        "name": "Global International Airways Corp."
+    },
+    {
+        "id": 629,
+        "code": "GJ",
+        "name": "Eurofly S.p.A"
+    },
+    {
+        "id": 630,
+        "code": "GJ (1)",
+        "name": "Mexicargo"
+    },
+    {
+        "id": 631,
+        "code": "GKQ",
+        "name": "Laker Airways"
+    },
+    {
+        "id": 632,
+        "code": "GL",
+        "name": "Miami Air International"
+    },
+    {
+        "id": 633,
+        "code": "GLW",
+        "name": "Golden West Airlines Co."
+    },
+    {
+        "id": 634,
+        "code": "GM",
+        "name": "Air America"
+    },
+    {
+        "id": 635,
+        "code": "GMA",
+        "name": "Green Mountain Airlines Ltd."
+    },
+    {
+        "id": 636,
+        "code": "GOF",
+        "name": "Copper State Airlines"
+    },
+    {
+        "id": 637,
+        "code": "GPA",
+        "name": "GP Express Airlines"
+    },
+    {
+        "id": 638,
+        "code": "GQ",
+        "name": "Big Sky Airlines Inc."
+    },
+    {
+        "id": 639,
+        "code": "GR",
+        "name": "Gemini Air Cargo Airways"
+    },
+    {
+        "id": 640,
+        "code": "GRA",
+        "name": "Gorda Aero Service"
+    },
+    {
+        "id": 641,
+        "code": "GRD",
+        "name": "Grand Canyon Airlines"
+    },
+    {
+        "id": 642,
+        "code": "GRO",
+        "name": "Isle Royale Seaplane Serv."
+    },
+    {
+        "id": 643,
+        "code": "GS",
+        "name": "Air Foyle Limited"
+    },
+    {
+        "id": 644,
+        "code": "GSA",
+        "name": "Golden Gate Airlines Inc."
+    },
+    {
+        "id": 645,
+        "code": "GSC",
+        "name": "GCS Air Service"
+    },
+    {
+        "id": 646,
+        "code": "GSL",
+        "name": "Golden South Airlines Inc."
+    },
+    {
+        "id": 647,
+        "code": "GSQ",
+        "name": "Global Supply System"
+    },
+    {
+        "id": 648,
+        "code": "GST",
+        "name": "Golden State Airlines"
+    },
+    {
+        "id": 649,
+        "code": "GU",
+        "name": "Aviateca"
+    },
+    {
+        "id": 650,
+        "code": "GUL",
+        "name": "Gull Air Inc."
+    },
+    {
+        "id": 651,
+        "code": "GUN",
+        "name": "Gunnel Aviation Inc."
+    },
+    {
+        "id": 652,
+        "code": "GV",
+        "name": "Grant Aviation"
+    },
+    {
+        "id": 653,
+        "code": "GW",
+        "name": "Central American Airlines"
+    },
+    {
+        "id": 654,
+        "code": "GWA",
+        "name": "Great Western Aviation"
+    },
+    {
+        "id": 655,
+        "code": "GWE",
+        "name": "Ross Aviation Inc."
+    },
+    {
+        "id": 656,
+        "code": "GX",
+        "name": "Air Ontario Limited"
+    },
+    {
+        "id": 657,
+        "code": "GY",
+        "name": "Guyana Airways Corporation"
+    },
+    {
+        "id": 658,
+        "code": "H2",
+        "name": "City Bird"
+    },
+    {
+        "id": 659,
+        "code": "H5",
+        "name": "Magadan Airlines"
+    },
+    {
+        "id": 660,
+        "code": "H6",
+        "name": "Hageland Aviation Service"
+    },
+    {
+        "id": 661,
+        "code": "HA",
+        "name": "Hawaiian Airlines Inc."
+    },
+    {
+        "id": 662,
+        "code": "HAQ",
+        "name": "Hapag Lloyd Flug."
+    },
+    {
+        "id": 663,
+        "code": "HAR",
+        "name": "Friendship Air Alaska"
+    },
+    {
+        "id": 664,
+        "code": "HB",
+        "name": "Homer Air"
+    },
+    {
+        "id": 665,
+        "code": "HB (1)",
+        "name": "Air Club International"
+    },
+    {
+        "id": 666,
+        "code": "HBQ",
+        "name": "Harris Air Services"
+    },
+    {
+        "id": 667,
+        "code": "HCQ",
+        "name": "Av Atlantic"
+    },
+    {
+        "id": 668,
+        "code": "HEL",
+        "name": "Helitrans"
+    },
+    {
+        "id": 669,
+        "code": "HEP",
+        "name": "Hub Express"
+    },
+    {
+        "id": 670,
+        "code": "HER",
+        "name": "Markair Express"
+    },
+    {
+        "id": 671,
+        "code": "HET",
+        "name": "Helitac Aviation"
+    },
+    {
+        "id": 672,
+        "code": "HEU",
+        "name": "Heussler Air Service Corp"
+    },
+    {
+        "id": 673,
+        "code": "HFQ",
+        "name": "Haiti Air Freight Intl"
+    },
+    {
+        "id": 674,
+        "code": "HFS",
+        "name": "Hensley Flying Service Inc."
+    },
+    {
+        "id": 675,
+        "code": "HIQ",
+        "name": "Business Flights Ltd."
+    },
+    {
+        "id": 676,
+        "code": "HJ",
+        "name": "Air Haiti S. A."
+    },
+    {
+        "id": 677,
+        "code": "HK",
+        "name": "Time Air Sweden Ab"
+    },
+    {
+        "id": 678,
+        "code": "HLQ",
+        "name": "Heavylift Cargo Airlines Lt"
+    },
+    {
+        "id": 679,
+        "code": "HMZ",
+        "name": "Long Island Airlines"
+    },
+    {
+        "id": 680,
+        "code": "HNS",
+        "name": "Haines Airways"
+    },
+    {
+        "id": 681,
+        "code": "HOL",
+        "name": "Holiday Airlines Inc."
+    },
+    {
+        "id": 682,
+        "code": "HOQ",
+        "name": "Holidair Airways"
+    },
+    {
+        "id": 683,
+        "code": "HOR",
+        "name": "Iowa Airlines"
+    },
+    {
+        "id": 684,
+        "code": "HP",
+        "name": "America West Airlines Inc. (Merged with US Airways 9/05. Stopped reporting 10/07.)"
+    },
+    {
+        "id": 685,
+        "code": "HPZ",
+        "name": "Pacific Coast Airlines"
+    },
+    {
+        "id": 686,
+        "code": "HQ",
+        "name": "Harmony Airways"
+    },
+    {
+        "id": 687,
+        "code": "HQ (1)",
+        "name": "Business Express"
+    },
+    {
+        "id": 688,
+        "code": "HQQ",
+        "name": "Harlequin Air Corporation"
+    },
+    {
+        "id": 689,
+        "code": "HRA",
+        "name": "Trans-National Airlines Haw"
+    },
+    {
+        "id": 690,
+        "code": "HRG",
+        "name": "Heritage Airlines"
+    },
+    {
+        "id": 691,
+        "code": "HRQ",
+        "name": "Tar Airlines"
+    },
+    {
+        "id": 692,
+        "code": "HRZ",
+        "name": "Allegheny Airlines"
+    },
+    {
+        "id": 693,
+        "code": "HSV",
+        "name": "Harbor Air Service"
+    },
+    {
+        "id": 694,
+        "code": "HSZ",
+        "name": "Scenic Airlines Inc."
+    },
+    {
+        "id": 695,
+        "code": "HU",
+        "name": "Hainan Airlines Company Limited"
+    },
+    {
+        "id": 696,
+        "code": "HUB",
+        "name": "Skystream Airlines"
+    },
+    {
+        "id": 697,
+        "code": "HVQ",
+        "name": "Transavia Holland B. V."
+    },
+    {
+        "id": 698,
+        "code": "HWK",
+        "name": "Hawking Corporation"
+    },
+    {
+        "id": 699,
+        "code": "HX",
+        "name": "Guy-America Airways Inc."
+    },
+    {
+        "id": 700,
+        "code": "HY",
+        "name": "Uzbekistan Airways"
+    },
+    {
+        "id": 701,
+        "code": "HYA",
+        "name": "Hyannis Aviation"
+    },
+    {
+        "id": 702,
+        "code": "IA",
+        "name": "Iraqi Airways"
+    },
+    {
+        "id": 703,
+        "code": "IB",
+        "name": "Iberia Air Lines Of Spain"
+    },
+    {
+        "id": 704,
+        "code": "ICF",
+        "name": "Iowa City Flying Service"
+    },
+    {
+        "id": 705,
+        "code": "ICH",
+        "name": "Island Air Charters"
+    },
+    {
+        "id": 706,
+        "code": "ICQ",
+        "name": "Iscargo Hf"
+    },
+    {
+        "id": 707,
+        "code": "IDQ",
+        "name": "Intl Air Service Co. Ltd."
+    },
+    {
+        "id": 708,
+        "code": "IEX",
+        "name": "Island Air Express"
+    },
+    {
+        "id": 709,
+        "code": "IG",
+        "name": "Meridiana S.p.A"
+    },
+    {
+        "id": 710,
+        "code": "IGA",
+        "name": "Global Jet Austria, GmbH"
+    },
+    {
+        "id": 711,
+        "code": "III",
+        "name": "Idee Industries Inc."
+    },
+    {
+        "id": 712,
+        "code": "IJ",
+        "name": "Great Wall Airlines Company Limited"
+    },
+    {
+        "id": 713,
+        "code": "IKQ",
+        "name": "Tradewinds Airways Ltd."
+    },
+    {
+        "id": 714,
+        "code": "IMP",
+        "name": "Imperial Airlines Inc."
+    },
+    {
+        "id": 715,
+        "code": "IN",
+        "name": "Aerlinte Eireann Teoranta"
+    },
+    {
+        "id": 716,
+        "code": "INA",
+        "name": "Inland Empire Airlines Inc."
+    },
+    {
+        "id": 717,
+        "code": "IND",
+        "name": "Indiana Airways Inc. (Pa)"
+    },
+    {
+        "id": 718,
+        "code": "INQ",
+        "name": "Independent Air Inc."
+    },
+    {
+        "id": 719,
+        "code": "IOW",
+        "name": "Iowa Airways"
+    },
+    {
+        "id": 720,
+        "code": "IPI",
+        "name": "Indo-Pacific International"
+    },
+    {
+        "id": 721,
+        "code": "IPQ",
+        "name": "Aruba Cargo"
+    },
+    {
+        "id": 722,
+        "code": "IPS",
+        "name": "Island Express"
+    },
+    {
+        "id": 723,
+        "code": "IR",
+        "name": "Iran National Airlines Corp"
+    },
+    {
+        "id": 724,
+        "code": "IRQ",
+        "name": "Interstate Airlines Inc."
+    },
+    {
+        "id": 725,
+        "code": "ISL",
+        "name": "Island Airlines"
+    },
+    {
+        "id": 726,
+        "code": "ITQ",
+        "name": "Interamericana De Aviacion"
+    },
+    {
+        "id": 727,
+        "code": "IW",
+        "name": "Air Liberte Aka Aom Minerve"
+    },
+    {
+        "id": 728,
+        "code": "IW (1)",
+        "name": "Best Airlines Inc."
+    },
+    {
+        "id": 729,
+        "code": "IXQ",
+        "name": "Inair"
+    },
+    {
+        "id": 730,
+        "code": "J5",
+        "name": "Alaska Seaplane Service"
+    },
+    {
+        "id": 731,
+        "code": "J6",
+        "name": "Larrys Flying Service"
+    },
+    {
+        "id": 732,
+        "code": "J7",
+        "name": "Valujet Airlines Inc."
+    },
+    {
+        "id": 733,
+        "code": "JAG",
+        "name": "JetAlliance Flugbetriebs d/b/a JAF Airservice"
+    },
+    {
+        "id": 734,
+        "code": "JAM",
+        "name": "Sunbelt Airlines Inc."
+    },
+    {
+        "id": 735,
+        "code": "JAQ",
+        "name": "Jamaica Air Freighters"
+    },
+    {
+        "id": 736,
+        "code": "JB",
+        "name": "Helijet International Inc."
+    },
+    {
+        "id": 737,
+        "code": "JCM",
+        "name": "Air Chico"
+    },
+    {
+        "id": 738,
+        "code": "JCQ",
+        "name": "Jet Connection Businessflight Ag"
+    },
+    {
+        "id": 739,
+        "code": "JCZ",
+        "name": "Rocky Mountain Airways Inc."
+    },
+    {
+        "id": 740,
+        "code": "JD",
+        "name": "Japan Air System Co. Ltd."
+    },
+    {
+        "id": 741,
+        "code": "JER",
+        "name": "Jer-Don Air"
+    },
+    {
+        "id": 742,
+        "code": "JF",
+        "name": "L.A.B. Flying Service Inc."
+    },
+    {
+        "id": 743,
+        "code": "JI",
+        "name": "Jade Cargo International"
+    },
+    {
+        "id": 744,
+        "code": "JI (1)",
+        "name": "Midway Airlines Inc."
+    },
+    {
+        "id": 745,
+        "code": "JIQ",
+        "name": "Jet Fleet Intl. Airlines"
+    },
+    {
+        "id": 746,
+        "code": "JJ",
+        "name": "Transportes Aeros Meridiona"
+    },
+    {
+        "id": 747,
+        "code": "JK",
+        "name": "Spanair S.A."
+    },
+    {
+        "id": 748,
+        "code": "JK (1)",
+        "name": "Sunworld International Airways Inc."
+    },
+    {
+        "id": 749,
+        "code": "JKQ",
+        "name": "Express One International Inc."
+    },
+    {
+        "id": 750,
+        "code": "JL",
+        "name": "Japan Air Lines Co. Ltd."
+    },
+    {
+        "id": 751,
+        "code": "JM",
+        "name": "Air Jamaica Limited"
+    },
+    {
+        "id": 752,
+        "code": "JMA",
+        "name": "Jim Air Inc."
+    },
+    {
+        "id": 753,
+        "code": "JN",
+        "name": "Excel Airways"
+    },
+    {
+        "id": 754,
+        "code": "JO",
+        "name": "Jalways Co. Ltd."
+    },
+    {
+        "id": 755,
+        "code": "JQ",
+        "name": "Jetstar Airways Pty Limited"
+    },
+    {
+        "id": 756,
+        "code": "JR",
+        "name": "Aero California"
+    },
+    {
+        "id": 757,
+        "code": "JTA",
+        "name": "Jetaire Airlines Inc."
+    },
+    {
+        "id": 758,
+        "code": "JU",
+        "name": "Yugoslav Airlines"
+    },
+    {
+        "id": 759,
+        "code": "JW",
+        "name": "Arrow Air Inc."
+    },
+    {
+        "id": 760,
+        "code": "JX",
+        "name": "Southeast Airlines"
+    },
+    {
+        "id": 761,
+        "code": "JX (1)",
+        "name": "Jes Air Ltd."
+    },
+    {
+        "id": 762,
+        "code": "JXQ",
+        "name": "Allarco Developments Ltd."
+    },
+    {
+        "id": 763,
+        "code": "JZ",
+        "name": "Japan Air Charter Co. Ltd."
+    },
+    {
+        "id": 764,
+        "code": "K3",
+        "name": "Venture Travel LLC d/b/a Taquan Air Service"
+    },
+    {
+        "id": 765,
+        "code": "K5",
+        "name": "SeaPort Airlines, Inc. d/b/a Wings of Alaska"
+    },
+    {
+        "id": 766,
+        "code": "K7",
+        "name": "Arizona Express"
+    },
+    {
+        "id": 767,
+        "code": "K8",
+        "name": "Caribbean Sun Airlines, Inc. d/b/a World Atlantic Airlines"
+    },
+    {
+        "id": 768,
+        "code": "K8 (1)",
+        "name": "Dutch Caribbean Airlines"
+    },
+    {
+        "id": 769,
+        "code": "KA",
+        "name": "Hong Kong Dragonair"
+    },
+    {
+        "id": 770,
+        "code": "KAH",
+        "name": "Kenmore Air Harbor"
+    },
+    {
+        "id": 771,
+        "code": "KAI",
+        "name": "Knight Airlines Inc."
+    },
+    {
+        "id": 772,
+        "code": "KAQ",
+        "name": "Kalitta Air LLC"
+    },
+    {
+        "id": 773,
+        "code": "KAT",
+        "name": "Katmai Air"
+    },
+    {
+        "id": 774,
+        "code": "KB",
+        "name": "Haiti Air"
+    },
+    {
+        "id": 775,
+        "code": "KE",
+        "name": "Korean Air Lines Co. Ltd."
+    },
+    {
+        "id": 776,
+        "code": "KEA",
+        "name": "Keene Airways"
+    },
+    {
+        "id": 777,
+        "code": "KEE",
+        "name": "Key Airlines"
+    },
+    {
+        "id": 778,
+        "code": "KET",
+        "name": "Ketchikan Air Service"
+    },
+    {
+        "id": 779,
+        "code": "KFS",
+        "name": "King Flying Service"
+    },
+    {
+        "id": 780,
+        "code": "KH",
+        "name": "Aloha Air Cargo"
+    },
+    {
+        "id": 781,
+        "code": "KI",
+        "name": "Time Air Ltd."
+    },
+    {
+        "id": 782,
+        "code": "KIN",
+        "name": "Golden Pacific Airlines"
+    },
+    {
+        "id": 783,
+        "code": "KKQ",
+        "name": "Transmeridian Air Cargo Ltd."
+    },
+    {
+        "id": 784,
+        "code": "KL",
+        "name": "Klm Royal Dutch Airlines"
+    },
+    {
+        "id": 785,
+        "code": "KLQ",
+        "name": "Kalitta Charters II"
+    },
+    {
+        "id": 786,
+        "code": "KM",
+        "name": "Air Malta"
+    },
+    {
+        "id": 787,
+        "code": "KN",
+        "name": "Morris Air Corporation"
+    },
+    {
+        "id": 788,
+        "code": "KO",
+        "name": "Alaska Central Express"
+    },
+    {
+        "id": 789,
+        "code": "KOD",
+        "name": "Kodiak Airways Inc."
+    },
+    {
+        "id": 790,
+        "code": "KP",
+        "name": "Kiwi International"
+    },
+    {
+        "id": 791,
+        "code": "KR",
+        "name": "Kitty Hawk Aircargo"
+    },
+    {
+        "id": 792,
+        "code": "KR (1)",
+        "name": "Kar-Air Oy"
+    },
+    {
+        "id": 793,
+        "code": "KS",
+        "name": "Peninsula Airways Inc."
+    },
+    {
+        "id": 794,
+        "code": "KTQ",
+        "name": "Turks Air Ltd."
+    },
+    {
+        "id": 795,
+        "code": "KU",
+        "name": "Kuwait Airways Corp."
+    },
+    {
+        "id": 796,
+        "code": "KW",
+        "name": "Carnival Air Lines Inc."
+    },
+    {
+        "id": 797,
+        "code": "KWQ",
+        "name": "Kelowna Flightcraft Air Cha"
+    },
+    {
+        "id": 798,
+        "code": "KWZ",
+        "name": "Crown Air"
+    },
+    {
+        "id": 799,
+        "code": "KX",
+        "name": "Cayman Airways Limited"
+    },
+    {
+        "id": 800,
+        "code": "KXZ",
+        "name": "Chaparral Airlines Inc."
+    },
+    {
+        "id": 801,
+        "code": "KZ",
+        "name": "Nippon Cargo Airlines"
+    },
+    {
+        "id": 802,
+        "code": "L2",
+        "name": "Lynden Air Cargo Airlines"
+    },
+    {
+        "id": 803,
+        "code": "L3",
+        "name": "Lynx Aviation d/b/a Frontier Airlines"
+    },
+    {
+        "id": 804,
+        "code": "L7",
+        "name": "Lan Colombia"
+    },
+    {
+        "id": 805,
+        "code": "LA",
+        "name": "Lan-Chile Airlines"
+    },
+    {
+        "id": 806,
+        "code": "LAA",
+        "name": "La Skycab Airline"
+    },
+    {
+        "id": 807,
+        "code": "LAH",
+        "name": "La Helicopter"
+    },
+    {
+        "id": 808,
+        "code": "LAN",
+        "name": "Lancer Aviation Inc."
+    },
+    {
+        "id": 809,
+        "code": "LAP",
+        "name": "Lapsa"
+    },
+    {
+        "id": 810,
+        "code": "LAR",
+        "name": "Laredo Air"
+    },
+    {
+        "id": 811,
+        "code": "LAS",
+        "name": "Lake Union Air Service"
+    },
+    {
+        "id": 812,
+        "code": "LAW",
+        "name": "Lawrence Aviation"
+    },
+    {
+        "id": 813,
+        "code": "LB",
+        "name": "Lloyd Aereo Boliviano S. A."
+    },
+    {
+        "id": 814,
+        "code": "LBQ",
+        "name": "Millon Air Inc."
+    },
+    {
+        "id": 815,
+        "code": "LC",
+        "name": "Varig Logistica S/A"
+    },
+    {
+        "id": 816,
+        "code": "LC (1)",
+        "name": "Lineas Aereas Del Caribe"
+    },
+    {
+        "id": 817,
+        "code": "LC (2)",
+        "name": "Legend Airlines"
+    },
+    {
+        "id": 818,
+        "code": "LCQ",
+        "name": "Latcr"
+    },
+    {
+        "id": 819,
+        "code": "LCT",
+        "name": "Lake Coastal"
+    },
+    {
+        "id": 820,
+        "code": "LEQ",
+        "name": "Le Point Air"
+    },
+    {
+        "id": 821,
+        "code": "LEX",
+        "name": "L''Express"
+    },
+    {
+        "id": 822,
+        "code": "LF",
+        "name": "Jettrain Airlines"
+    },
+    {
+        "id": 823,
+        "code": "LG",
+        "name": "Luxair"
+    },
+    {
+        "id": 824,
+        "code": "LGQ",
+        "name": "Lineas Aereas Allegro"
+    },
+    {
+        "id": 825,
+        "code": "LH",
+        "name": "Lufthansa German Airlines"
+    },
+    {
+        "id": 826,
+        "code": "LHA",
+        "name": "Havasu Airlines"
+    },
+    {
+        "id": 827,
+        "code": "LIQ",
+        "name": "Liat (1974) Limited"
+    },
+    {
+        "id": 828,
+        "code": "LJ",
+        "name": "Jin Air Co Ltd."
+    },
+    {
+        "id": 829,
+        "code": "LKN",
+        "name": "Loken Aviation"
+    },
+    {
+        "id": 830,
+        "code": "LLA",
+        "name": "Lakeland Aviation"
+    },
+    {
+        "id": 831,
+        "code": "LNQ",
+        "name": "Aerolineas Latinas"
+    },
+    {
+        "id": 832,
+        "code": "LO",
+        "name": "Polskie Linie Lotnicze"
+    },
+    {
+        "id": 833,
+        "code": "LOQ",
+        "name": "Lorair Ltd."
+    },
+    {
+        "id": 834,
+        "code": "LOS",
+        "name": "Aero Commuter"
+    },
+    {
+        "id": 835,
+        "code": "LP",
+        "name": "Lan Peru Airlines"
+    },
+    {
+        "id": 836,
+        "code": "LP (1)",
+        "name": "The Hawaii Express Inc."
+    },
+    {
+        "id": 837,
+        "code": "LR",
+        "name": "Lacsa"
+    },
+    {
+        "id": 838,
+        "code": "LRQ",
+        "name": "Air Liberte"
+    },
+    {
+        "id": 839,
+        "code": "LSQ",
+        "name": "Lineas Aereas Suramerican"
+    },
+    {
+        "id": 840,
+        "code": "LSZ",
+        "name": "Alaska Island Air Inc."
+    },
+    {
+        "id": 841,
+        "code": "LT",
+        "name": "Luftransport-Unternehmen"
+    },
+    {
+        "id": 842,
+        "code": "LU",
+        "name": "Air Atlantic Dominicana"
+    },
+    {
+        "id": 843,
+        "code": "LUQ",
+        "name": "Lineas Aereas La-Tur Sa"
+    },
+    {
+        "id": 844,
+        "code": "LVA",
+        "name": "Las Vegas Airlines"
+    },
+    {
+        "id": 845,
+        "code": "LW",
+        "name": "Pacific Wings Airlines"
+    },
+    {
+        "id": 846,
+        "code": "LX",
+        "name": "Swiss International Airlines"
+    },
+    {
+        "id": 847,
+        "code": "LXQ",
+        "name": "Translux Intl Airlines"
+    },
+    {
+        "id": 848,
+        "code": "LY",
+        "name": "El Al Israel Airlines Ltd."
+    },
+    {
+        "id": 849,
+        "code": "LZ",
+        "name": "Balkan Bulgarian Airlines"
+    },
+    {
+        "id": 850,
+        "code": "LZQ",
+        "name": "Leisure International Airways Ltd."
+    },
+    {
+        "id": 851,
+        "code": "M3",
+        "name": "ABSA-Aerolinhas Brasileiras"
+    },
+    {
+        "id": 852,
+        "code": "M6",
+        "name": "Amerijet International"
+    },
+    {
+        "id": 853,
+        "code": "M7",
+        "name": "Aerotransportes Mas De Crga"
+    },
+    {
+        "id": 854,
+        "code": "MA",
+        "name": "Malev Hungarian Airlines"
+    },
+    {
+        "id": 855,
+        "code": "MAA",
+        "name": "Maui Airlines"
+    },
+    {
+        "id": 856,
+        "code": "MAC",
+        "name": "Mackey International Inc."
+    },
+    {
+        "id": 857,
+        "code": "MAE",
+        "name": "Mid-Atlantic Exp. Airlines"
+    },
+    {
+        "id": 858,
+        "code": "MAG",
+        "name": "Magum Airlines"
+    },
+    {
+        "id": 859,
+        "code": "MAI",
+        "name": "The Maui Commuter"
+    },
+    {
+        "id": 860,
+        "code": "MAQ",
+        "name": "Millardair Limited"
+    },
+    {
+        "id": 861,
+        "code": "MAR",
+        "name": "Marshall''s Air Inc."
+    },
+    {
+        "id": 862,
+        "code": "MAV",
+        "name": "Maverick Airways"
+    },
+    {
+        "id": 863,
+        "code": "MAX",
+        "name": "Maxair Inc."
+    },
+    {
+        "id": 864,
+        "code": "MB",
+        "name": "Samoa Airlines Inc."
+    },
+    {
+        "id": 865,
+        "code": "MC",
+        "name": "Transtar Airlines Corp."
+    },
+    {
+        "id": 866,
+        "code": "MCO",
+        "name": "Mid Continental Airlines In"
+    },
+    {
+        "id": 867,
+        "code": "MDC",
+        "name": "Midcontinent Airlines"
+    },
+    {
+        "id": 868,
+        "code": "MDU",
+        "name": "Metro Airlines"
+    },
+    {
+        "id": 869,
+        "code": "ME",
+        "name": "Middle East Airlines S.A.L."
+    },
+    {
+        "id": 870,
+        "code": "MEA",
+        "name": "Manhattan Express"
+    },
+    {
+        "id": 871,
+        "code": "MET",
+        "name": "Metroplex Airlines"
+    },
+    {
+        "id": 872,
+        "code": "MEX",
+        "name": "Metro Express 11"
+    },
+    {
+        "id": 873,
+        "code": "MG",
+        "name": "Champion Air"
+    },
+    {
+        "id": 874,
+        "code": "MGQ",
+        "name": "Montana Austria Flugetrieb"
+    },
+    {
+        "id": 875,
+        "code": "MH",
+        "name": "Malaysian Airline System"
+    },
+    {
+        "id": 876,
+        "code": "MHK",
+        "name": "Mohawk Airlines"
+    },
+    {
+        "id": 877,
+        "code": "MHO",
+        "name": "Mahalo Air"
+    },
+    {
+        "id": 878,
+        "code": "MIN",
+        "name": "Minuteman Aviation Inc."
+    },
+    {
+        "id": 879,
+        "code": "MIS",
+        "name": "Midstate Airlines Inc."
+    },
+    {
+        "id": 880,
+        "code": "MIY",
+        "name": "Midway Aviation Inc."
+    },
+    {
+        "id": 881,
+        "code": "MJ",
+        "name": "Lapa-Lineas Aereas Privadas"
+    },
+    {
+        "id": 882,
+        "code": "MKQ",
+        "name": "Airmark Corporation"
+    },
+    {
+        "id": 883,
+        "code": "ML",
+        "name": "Aero Costa Rica"
+    },
+    {
+        "id": 884,
+        "code": "ML (1)",
+        "name": "Midway Airlines Inc. (1)"
+    },
+    {
+        "id": 885,
+        "code": "MLL",
+        "name": "Miller Air Transportersinc"
+    },
+    {
+        "id": 886,
+        "code": "MLX",
+        "name": "Merlin Express"
+    },
+    {
+        "id": 887,
+        "code": "MM",
+        "name": "Euro Atlantic Airways"
+    },
+    {
+        "id": 888,
+        "code": "MM (1)",
+        "name": "Sociedad Aeronautica De Med"
+    },
+    {
+        "id": 889,
+        "code": "MMH",
+        "name": "Ocean Airways Inc."
+    },
+    {
+        "id": 890,
+        "code": "MNA",
+        "name": "M & N Aviation"
+    },
+    {
+        "id": 891,
+        "code": "MNZ",
+        "name": "Cumberland Airlines"
+    },
+    {
+        "id": 892,
+        "code": "MOQ",
+        "name": "Morningstar Air Express"
+    },
+    {
+        "id": 893,
+        "code": "MP",
+        "name": "Martinair Holland N.V."
+    },
+    {
+        "id": 894,
+        "code": "MPA",
+        "name": "Mid Pacific Airlines Inc."
+    },
+    {
+        "id": 895,
+        "code": "MPC",
+        "name": "Mid Pacific Air Corp."
+    },
+    {
+        "id": 896,
+        "code": "MQ",
+        "name": "American Eagle Airlines Inc."
+    },
+    {
+        "id": 897,
+        "code": "MRC",
+        "name": "Marco Island Airways Inc."
+    },
+    {
+        "id": 898,
+        "code": "MRQ",
+        "name": "National Air Cargo Group, Inc. d/b/a Murray Air"
+    },
+    {
+        "id": 899,
+        "code": "MRR",
+        "name": "Merrimack Aviation Inc."
+    },
+    {
+        "id": 900,
+        "code": "MS",
+        "name": "Egyptair"
+    },
+    {
+        "id": 901,
+        "code": "MST",
+        "name": "Midwest Aviation"
+    },
+    {
+        "id": 902,
+        "code": "MT",
+        "name": "Thomas Cook Airlines Uk Ltd."
+    },
+    {
+        "id": 903,
+        "code": "MT (1)",
+        "name": "Flying Colours Airlines Ltd."
+    },
+    {
+        "id": 904,
+        "code": "MTA",
+        "name": "Arkansas Traveler Airline"
+    },
+    {
+        "id": 905,
+        "code": "MTR",
+        "name": "Metroflight Airlines"
+    },
+    {
+        "id": 906,
+        "code": "MTV",
+        "name": "Mst Aviation"
+    },
+    {
+        "id": 907,
+        "code": "MTX",
+        "name": "Mountain Air Express"
+    },
+    {
+        "id": 908,
+        "code": "MU",
+        "name": "China Eastern Airlines"
+    },
+    {
+        "id": 909,
+        "code": "MU (1)",
+        "name": "Mcclain Airlines Inc."
+    },
+    {
+        "id": 910,
+        "code": "MUA",
+        "name": "Manu''a Air Transport"
+    },
+    {
+        "id": 911,
+        "code": "MUQ",
+        "name": "Aerolineas Mundo"
+    },
+    {
+        "id": 912,
+        "code": "MVA",
+        "name": "Mississippi Valley Airlines"
+    },
+    {
+        "id": 913,
+        "code": "MWA",
+        "name": "Mountain West Airlines"
+    },
+    {
+        "id": 914,
+        "code": "MX",
+        "name": "Compania Mexicana De Aviaci"
+    },
+    {
+        "id": 915,
+        "code": "MY",
+        "name": "MAXjet"
+    },
+    {
+        "id": 916,
+        "code": "MYQ",
+        "name": "Lineas Aereas Mayas (Lamsa)"
+    },
+    {
+        "id": 917,
+        "code": "MZ",
+        "name": "P.N. Merpati Nusantara Air."
+    },
+    {
+        "id": 918,
+        "code": "N5",
+        "name": "Skagway Air Service"
+    },
+    {
+        "id": 919,
+        "code": "N5 (1)",
+        "name": "Nations Air Express Inc."
+    },
+    {
+        "id": 920,
+        "code": "N6",
+        "name": "Aero Continente"
+    },
+    {
+        "id": 921,
+        "code": "N7",
+        "name": "National Airlines"
+    },
+    {
+        "id": 922,
+        "code": "NA",
+        "name": "North American Airlines"
+    },
+    {
+        "id": 923,
+        "code": "NAC",
+        "name": "National Air Commuter Inc."
+    },
+    {
+        "id": 924,
+        "code": "NAP",
+        "name": "Npa Inc."
+    },
+    {
+        "id": 925,
+        "code": "NAQ",
+        "name": "Nationair"
+    },
+    {
+        "id": 926,
+        "code": "NAS",
+        "name": "Nasville Eagle"
+    },
+    {
+        "id": 927,
+        "code": "NAT",
+        "name": "National Air"
+    },
+    {
+        "id": 928,
+        "code": "NB",
+        "name": "Sterling Cargo"
+    },
+    {
+        "id": 929,
+        "code": "NBQ",
+        "name": "Sterling Airways A/S"
+    },
+    {
+        "id": 930,
+        "code": "NC",
+        "name": "Northern Air Cargo Inc."
+    },
+    {
+        "id": 931,
+        "code": "NCA",
+        "name": "National Commuter Airlines"
+    },
+    {
+        "id": 932,
+        "code": "NCE",
+        "name": "Northcoast Executive"
+    },
+    {
+        "id": 933,
+        "code": "ND",
+        "name": "Intair"
+    },
+    {
+        "id": 934,
+        "code": "NEB",
+        "name": "New Born Wings Inc."
+    },
+    {
+        "id": 935,
+        "code": "NEC",
+        "name": "Nor East Commuter Airlines"
+    },
+    {
+        "id": 936,
+        "code": "NEQ",
+        "name": "North East Cargo Airlines"
+    },
+    {
+        "id": 937,
+        "code": "NER",
+        "name": "Northeast Express Regional (1)"
+    },
+    {
+        "id": 938,
+        "code": "NET",
+        "name": "Nacnet"
+    },
+    {
+        "id": 939,
+        "code": "NEV",
+        "name": "Nevada Airlines"
+    },
+    {
+        "id": 940,
+        "code": "NEW",
+        "name": "New England Airlines Inc."
+    },
+    {
+        "id": 941,
+        "code": "NEX",
+        "name": "Northeast Express Regional"
+    },
+    {
+        "id": 942,
+        "code": "NFA",
+        "name": "National Florida Airlines"
+    },
+    {
+        "id": 943,
+        "code": "NFQ",
+        "name": "North Cariboo Flying Serv."
+    },
+    {
+        "id": 944,
+        "code": "NG",
+        "name": "Lauda Air Luftfahrt Ag"
+    },
+    {
+        "id": 945,
+        "code": "NGL",
+        "name": "Northern Eagle Airways Inc."
+    },
+    {
+        "id": 946,
+        "code": "NH",
+        "name": "All Nippon Airways Co."
+    },
+    {
+        "id": 947,
+        "code": "NHA",
+        "name": "Newair Flight Inc."
+    },
+    {
+        "id": 948,
+        "code": "NI",
+        "name": "Lanica"
+    },
+    {
+        "id": 949,
+        "code": "NI (1)",
+        "name": "American International Airways Inc."
+    },
+    {
+        "id": 950,
+        "code": "NJ",
+        "name": "Vanguard Airlines Inc."
+    },
+    {
+        "id": 951,
+        "code": "NJA",
+        "name": "N. J. Merrimack Airlines"
+    },
+    {
+        "id": 952,
+        "code": "NJE",
+        "name": "NetJets Transportes Aereos, S.A."
+    },
+    {
+        "id": 953,
+        "code": "NK",
+        "name": "Spirit Air Lines"
+    },
+    {
+        "id": 954,
+        "code": "NKQ",
+        "name": "Norcanair"
+    },
+    {
+        "id": 955,
+        "code": "NLQ",
+        "name": "Nolinor Aviation"
+    },
+    {
+        "id": 956,
+        "code": "NN",
+        "name": "Northward Airlines Ltd."
+    },
+    {
+        "id": 957,
+        "code": "NOQ",
+        "name": "Novair Airlines Ab"
+    },
+    {
+        "id": 958,
+        "code": "NPA",
+        "name": "North Pacific Airlines Inc."
+    },
+    {
+        "id": 959,
+        "code": "NPT",
+        "name": "E. J. A. Newport Inc."
+    },
+    {
+        "id": 960,
+        "code": "NQ",
+        "name": "Air Japan Co"
+    },
+    {
+        "id": 961,
+        "code": "NRN",
+        "name": "Northern Airlines Inc."
+    },
+    {
+        "id": 962,
+        "code": "NSQ",
+        "name": "North Coast Air Services"
+    },
+    {
+        "id": 963,
+        "code": "NTH",
+        "name": "Northaire"
+    },
+    {
+        "id": 964,
+        "code": "NTQ",
+        "name": "National Aviation Consult."
+    },
+    {
+        "id": 965,
+        "code": "NUM",
+        "name": "Lake State Airways"
+    },
+    {
+        "id": 966,
+        "code": "NUQ",
+        "name": "Air Niugini"
+    },
+    {
+        "id": 967,
+        "code": "NVQ",
+        "name": "Novair International Airways Ltd."
+    },
+    {
+        "id": 968,
+        "code": "NVX",
+        "name": "Nevis Express"
+    },
+    {
+        "id": 969,
+        "code": "NW",
+        "name": "Northwest Airlines Inc."
+    },
+    {
+        "id": 970,
+        "code": "NWQ",
+        "name": "N. W. Territorial Airways"
+    },
+    {
+        "id": 971,
+        "code": "NWS",
+        "name": "Northwest Seaplanes"
+    },
+    {
+        "id": 972,
+        "code": "NXQ",
+        "name": "North Vancouver Air"
+    },
+    {
+        "id": 973,
+        "code": "NY",
+        "name": "New York Air Inc."
+    },
+    {
+        "id": 974,
+        "code": "NYH",
+        "name": "New York Helicopter Corp."
+    },
+    {
+        "id": 975,
+        "code": "NZ",
+        "name": "Air New Zealand"
+    },
+    {
+        "id": 976,
+        "code": "OA",
+        "name": "Olympic Airways"
+    },
+    {
+        "id": 977,
+        "code": "OAK",
+        "name": "Harbor Airlines Inc."
+    },
+    {
+        "id": 978,
+        "code": "OB",
+        "name": "Oasis International Airlines S.A."
+    },
+    {
+        "id": 979,
+        "code": "OC",
+        "name": "Air California Inc."
+    },
+    {
+        "id": 980,
+        "code": "OCR",
+        "name": "Ocean Reef Airways Inc."
+    },
+    {
+        "id": 981,
+        "code": "OD",
+        "name": "Emerald Airlines Inc."
+    },
+    {
+        "id": 982,
+        "code": "OD (1)",
+        "name": "Aerocondor"
+    },
+    {
+        "id": 983,
+        "code": "OE",
+        "name": "Westair Airlines Inc."
+    },
+    {
+        "id": 984,
+        "code": "OF",
+        "name": "Air Finland Ltd."
+    },
+    {
+        "id": 985,
+        "code": "OFF",
+        "name": "Offshore Logistics"
+    },
+    {
+        "id": 986,
+        "code": "OH",
+        "name": "Comair Inc."
+    },
+    {
+        "id": 987,
+        "code": "OHA",
+        "name": "Omaha Aviation"
+    },
+    {
+        "id": 988,
+        "code": "OHZ",
+        "name": "Caribbean Air Services Inc."
+    },
+    {
+        "id": 989,
+        "code": "OI",
+        "name": "Prestige Airways"
+    },
+    {
+        "id": 990,
+        "code": "OIZ",
+        "name": "Corporate Air Inc."
+    },
+    {
+        "id": 991,
+        "code": "OJ",
+        "name": "Fly Jamaica Airways Limited"
+    },
+    {
+        "id": 992,
+        "code": "OK",
+        "name": "Czech Airlines"
+    },
+    {
+        "id": 993,
+        "code": "OMH",
+        "name": "Omniflight Helicopters"
+    },
+    {
+        "id": 994,
+        "code": "OMI",
+        "name": "Omniflight Airways"
+    },
+    {
+        "id": 995,
+        "code": "OMK",
+        "name": "Omak Aviation Airlines"
+    },
+    {
+        "id": 996,
+        "code": "OMN",
+        "name": "Omni Pacific Airline"
+    },
+    {
+        "id": 997,
+        "code": "OMQ",
+        "name": "Quassar De Mexico"
+    },
+    {
+        "id": 998,
+        "code": "ON",
+        "name": "Air Nauru"
+    },
+    {
+        "id": 999,
+        "code": "ONQ",
+        "name": "Nunasi-Central Airlines Ltd."
+    },
+    {
+        "id": 1000,
+        "code": "OO",
+        "name": "SkyWest Airlines Inc."
+    },
+    {
+        "id": 1001,
+        "code": "OOZ",
+        "name": "Sun Aire Lines"
+    },
+    {
+        "id": 1002,
+        "code": "OP",
+        "name": "Flying Boat Inc."
+    },
+    {
+        "id": 1003,
+        "code": "OP (1)",
+        "name": "Air Panama Internacional"
+    },
+    {
+        "id": 1004,
+        "code": "OPQ",
+        "name": "Orion Air"
+    },
+    {
+        "id": 1005,
+        "code": "OR",
+        "name": "TUI Airlines Nederland B.V."
+    },
+    {
+        "id": 1006,
+        "code": "ORI",
+        "name": "Orion Air Inc."
+    },
+    {
+        "id": 1007,
+        "code": "OS",
+        "name": "Austrian Airlines"
+    },
+    {
+        "id": 1008,
+        "code": "OTT",
+        "name": "Otter Air"
+    },
+    {
+        "id": 1009,
+        "code": "OV",
+        "name": "Aeromaritime"
+    },
+    {
+        "id": 1010,
+        "code": "OW",
+        "name": "Executive Airlines"
+    },
+    {
+        "id": 1011,
+        "code": "OWQ",
+        "name": "Ontario Worldair Limited"
+    },
+    {
+        "id": 1012,
+        "code": "OWS",
+        "name": "Air Kentucky Air Lines"
+    },
+    {
+        "id": 1013,
+        "code": "OZ",
+        "name": "Asiana Airlines Inc."
+    },
+    {
+        "id": 1014,
+        "code": "OZ (1)",
+        "name": "Ozark Air Lines Inc. (1)"
+    },
+    {
+        "id": 1015,
+        "code": "OZA",
+        "name": "Ozark Air Lines Inc."
+    },
+    {
+        "id": 1016,
+        "code": "P9",
+        "name": "Pro Air Inc."
+    },
+    {
+        "id": 1017,
+        "code": "PA",
+        "name": "Florida Coastal Airlines"
+    },
+    {
+        "id": 1018,
+        "code": "PA (1)",
+        "name": "Pan American World Airways (1)"
+    },
+    {
+        "id": 1019,
+        "code": "PA (2)",
+        "name": "Pan American World Airways"
+    },
+    {
+        "id": 1020,
+        "code": "PAI",
+        "name": "Permian Airways Inc."
+    },
+    {
+        "id": 1021,
+        "code": "PAQ",
+        "name": "Patriot Airlines Inc."
+    },
+    {
+        "id": 1022,
+        "code": "PAT",
+        "name": "Panorama Air Tours"
+    },
+    {
+        "id": 1023,
+        "code": "PBA",
+        "name": "Provincetown Boston"
+    },
+    {
+        "id": 1024,
+        "code": "PBQ",
+        "name": "Privatair"
+    },
+    {
+        "id": 1025,
+        "code": "PCA",
+        "name": "Piasa Commuter Airlines"
+    },
+    {
+        "id": 1026,
+        "code": "PCL",
+        "name": "Pacific Cal Air"
+    },
+    {
+        "id": 1027,
+        "code": "PCQ",
+        "name": "Pace Airlines"
+    },
+    {
+        "id": 1028,
+        "code": "PCR",
+        "name": "Pacair"
+    },
+    {
+        "id": 1029,
+        "code": "PD",
+        "name": "Porter Airlines, Inc."
+    },
+    {
+        "id": 1030,
+        "code": "PD (1)",
+        "name": "Pem-Air Limited"
+    },
+    {
+        "id": 1031,
+        "code": "PDA",
+        "name": "Trans Southern Airways"
+    },
+    {
+        "id": 1032,
+        "code": "PDQ",
+        "name": "Antigua Paradise Airways"
+    },
+    {
+        "id": 1033,
+        "code": "PE",
+        "name": "Air Europe S.P.A."
+    },
+    {
+        "id": 1034,
+        "code": "PE (1)",
+        "name": "People Express Airlines Inc."
+    },
+    {
+        "id": 1035,
+        "code": "PEA",
+        "name": "Pearson Aircraft"
+    },
+    {
+        "id": 1036,
+        "code": "PEQ",
+        "name": "SkyLink Express Inc."
+    },
+    {
+        "id": 1037,
+        "code": "PER",
+        "name": "Air Pennsylvania"
+    },
+    {
+        "id": 1038,
+        "code": "PET",
+        "name": "Petro Aviation Corp."
+    },
+    {
+        "id": 1039,
+        "code": "PFA",
+        "name": "Pacificair"
+    },
+    {
+        "id": 1040,
+        "code": "PFQ",
+        "name": "Asia Pacific"
+    },
+    {
+        "id": 1041,
+        "code": "PH",
+        "name": "Polynesian Airlines Ltd."
+    },
+    {
+        "id": 1042,
+        "code": "PHL",
+        "name": "Phillips Airlines"
+    },
+    {
+        "id": 1043,
+        "code": "PHR",
+        "name": "Pinehurst Airlines Inc."
+    },
+    {
+        "id": 1044,
+        "code": "PHX",
+        "name": "Phoenix Airlines"
+    },
+    {
+        "id": 1045,
+        "code": "PI",
+        "name": "Piedmont Aviation Inc."
+    },
+    {
+        "id": 1046,
+        "code": "PIA",
+        "name": "Pacific Island Airways"
+    },
+    {
+        "id": 1047,
+        "code": "PIQ",
+        "name": "Pacific International Airlines"
+    },
+    {
+        "id": 1048,
+        "code": "PK",
+        "name": "Pakistan International Airlines"
+    },
+    {
+        "id": 1049,
+        "code": "PKQ",
+        "name": "Skyworld Airlines Inc."
+    },
+    {
+        "id": 1050,
+        "code": "PL",
+        "name": "Aero Peru"
+    },
+    {
+        "id": 1051,
+        "code": "PLA",
+        "name": "Planes Inc."
+    },
+    {
+        "id": 1052,
+        "code": "PLQ",
+        "name": "Planet Airways"
+    },
+    {
+        "id": 1053,
+        "code": "PLZ",
+        "name": "Polar Airways Inc."
+    },
+    {
+        "id": 1054,
+        "code": "PM",
+        "name": "Prescott Support Company, Inc."
+    },
+    {
+        "id": 1055,
+        "code": "PMA",
+        "name": "Pacific Missionary Aviation"
+    },
+    {
+        "id": 1056,
+        "code": "PMT",
+        "name": "Pilgrim Aviation & Airlines"
+    },
+    {
+        "id": 1057,
+        "code": "PN",
+        "name": "Pan American Airways Corp."
+    },
+    {
+        "id": 1058,
+        "code": "PNM",
+        "name": "Panama Aviation"
+    },
+    {
+        "id": 1059,
+        "code": "PNQ",
+        "name": "Panagra Airways"
+    },
+    {
+        "id": 1060,
+        "code": "PNR",
+        "name": "Pioneer Airways"
+    },
+    {
+        "id": 1061,
+        "code": "PNS",
+        "name": "Pine State Airlines"
+    },
+    {
+        "id": 1062,
+        "code": "PO",
+        "name": "Polar Air Cargo Airways"
+    },
+    {
+        "id": 1063,
+        "code": "POA",
+        "name": "Potomac Air"
+    },
+    {
+        "id": 1064,
+        "code": "POC",
+        "name": "Pocono Airlines Inc."
+    },
+    {
+        "id": 1065,
+        "code": "POL",
+        "name": "Polar International"
+    },
+    {
+        "id": 1066,
+        "code": "POM",
+        "name": "Pompano Airways"
+    },
+    {
+        "id": 1067,
+        "code": "PON",
+        "name": "Ponderosa Aviation Inc."
+    },
+    {
+        "id": 1068,
+        "code": "POQ",
+        "name": "Polyot Airlines"
+    },
+    {
+        "id": 1069,
+        "code": "PP",
+        "name": "Jet Aviation Business Jets AG"
+    },
+    {
+        "id": 1070,
+        "code": "PPQ",
+        "name": "Propair"
+    },
+    {
+        "id": 1071,
+        "code": "PR",
+        "name": "Philippine Airlines Inc."
+    },
+    {
+        "id": 1072,
+        "code": "PRA",
+        "name": "Princeton Aviation Corp"
+    },
+    {
+        "id": 1073,
+        "code": "PRD",
+        "name": "Paradise Island Airlines"
+    },
+    {
+        "id": 1074,
+        "code": "PRM",
+        "name": "Prime Air Inc."
+    },
+    {
+        "id": 1075,
+        "code": "PRN",
+        "name": "Puerto Rico Intl Airlines"
+    },
+    {
+        "id": 1076,
+        "code": "PRO",
+        "name": "Sundance Airlines"
+    },
+    {
+        "id": 1077,
+        "code": "PRP",
+        "name": "Propheter Aviation"
+    },
+    {
+        "id": 1078,
+        "code": "PRQ",
+        "name": "Florida West Airlines Inc."
+    },
+    {
+        "id": 1079,
+        "code": "PRR",
+        "name": "Pro Air Services"
+    },
+    {
+        "id": 1080,
+        "code": "PS",
+        "name": "Pacific Southwest Airlines"
+    },
+    {
+        "id": 1081,
+        "code": "PSA",
+        "name": "P.S. Air Freight Inc."
+    },
+    {
+        "id": 1082,
+        "code": "PT",
+        "name": "Capital Cargo International"
+    },
+    {
+        "id": 1083,
+        "code": "PTQ",
+        "name": "Flight International"
+    },
+    {
+        "id": 1084,
+        "code": "PU",
+        "name": "Primeras Lineas Uruguays For International"
+    },
+    {
+        "id": 1085,
+        "code": "PUQ",
+        "name": "Aeropuma"
+    },
+    {
+        "id": 1086,
+        "code": "PV",
+        "name": "Eastern Provincial Airways"
+    },
+    {
+        "id": 1087,
+        "code": "PVA",
+        "name": "Precision Valley Aviation"
+    },
+    {
+        "id": 1088,
+        "code": "PW",
+        "name": "Pacific Western Airlines"
+    },
+    {
+        "id": 1089,
+        "code": "PY",
+        "name": "Surinam Airways Limited"
+    },
+    {
+        "id": 1090,
+        "code": "PZ",
+        "name": "Lineas Aereas Paraguayas"
+    },
+    {
+        "id": 1091,
+        "code": "Q2",
+        "name": "Zambia Airways Corp."
+    },
+    {
+        "id": 1092,
+        "code": "Q4",
+        "name": "Master Top Linhas Aereas, Ltda."
+    },
+    {
+        "id": 1093,
+        "code": "Q5",
+        "name": "40-Mile Air"
+    },
+    {
+        "id": 1094,
+        "code": "Q7",
+        "name": "Sobelair"
+    },
+    {
+        "id": 1095,
+        "code": "QB",
+        "name": "Inter-Quebec (Intair)"
+    },
+    {
+        "id": 1096,
+        "code": "QD",
+        "name": "Grand Airways Inc."
+    },
+    {
+        "id": 1097,
+        "code": "QF",
+        "name": "Qantas Airways Ltd."
+    },
+    {
+        "id": 1098,
+        "code": "QG",
+        "name": "Sky West Aviation Inc."
+    },
+    {
+        "id": 1099,
+        "code": "QH",
+        "name": "Air Florida Inc."
+    },
+    {
+        "id": 1100,
+        "code": "QK",
+        "name": "Jazz Aviation LP"
+    },
+    {
+        "id": 1101,
+        "code": "QN",
+        "name": "Royal Air"
+    },
+    {
+        "id": 1102,
+        "code": "QO",
+        "name": "Aeromexpress"
+    },
+    {
+        "id": 1103,
+        "code": "QOZ",
+        "name": "Bar Harbor Airways"
+    },
+    {
+        "id": 1104,
+        "code": "QQ",
+        "name": "Reno Air Inc."
+    },
+    {
+        "id": 1105,
+        "code": "QR",
+        "name": "Qatar Airways (Q.C.S.C)"
+    },
+    {
+        "id": 1106,
+        "code": "QS",
+        "name": "Travel Service, a.s."
+    },
+    {
+        "id": 1107,
+        "code": "QS (1)",
+        "name": "Northeastern International Airways"
+    },
+    {
+        "id": 1108,
+        "code": "QT",
+        "name": "Transportes Aereos Mercantiles Panamericanos S.A"
+    },
+    {
+        "id": 1109,
+        "code": "QTQ",
+        "name": "Aer Turas Teoranta"
+    },
+    {
+        "id": 1110,
+        "code": "QWE",
+        "name": "Qwest Commuter"
+    },
+    {
+        "id": 1111,
+        "code": "QX",
+        "name": "Horizon Air"
+    },
+    {
+        "id": 1112,
+        "code": "R3",
+        "name": "Air Company Yakutia"
+    },
+    {
+        "id": 1113,
+        "code": "RAL",
+        "name": "Royal-Air Ltd."
+    },
+    {
+        "id": 1114,
+        "code": "RAN",
+        "name": "Pan Am Express"
+    },
+    {
+        "id": 1115,
+        "code": "RAQ",
+        "name": "Arista International Airlines Inc."
+    },
+    {
+        "id": 1116,
+        "code": "RAY",
+        "name": "Royale Airlines Inc."
+    },
+    {
+        "id": 1117,
+        "code": "RB",
+        "name": "Syrian Arab Airlines"
+    },
+    {
+        "id": 1118,
+        "code": "RC",
+        "name": "Republic Airlines Inc."
+    },
+    {
+        "id": 1119,
+        "code": "RCA",
+        "name": "Mid-South Aviation Inc. (1)"
+    },
+    {
+        "id": 1120,
+        "code": "RD",
+        "name": "Ryan International Airlines"
+    },
+    {
+        "id": 1121,
+        "code": "RD (1)",
+        "name": "Airlift International Inc."
+    },
+    {
+        "id": 1122,
+        "code": "RDR",
+        "name": "Rader Aviation"
+    },
+    {
+        "id": 1123,
+        "code": "RDW",
+        "name": "Redwing Airways"
+    },
+    {
+        "id": 1124,
+        "code": "REA",
+        "name": "Realwest Airlines"
+    },
+    {
+        "id": 1125,
+        "code": "RED",
+        "name": "Aerosun International Airlines Inc."
+    },
+    {
+        "id": 1126,
+        "code": "REQ",
+        "name": "Renown Aviation"
+    },
+    {
+        "id": 1127,
+        "code": "RES",
+        "name": "Resort Airlines Inc."
+    },
+    {
+        "id": 1128,
+        "code": "RG",
+        "name": "Varig S. A."
+    },
+    {
+        "id": 1129,
+        "code": "RGQ",
+        "name": "Regency Air"
+    },
+    {
+        "id": 1130,
+        "code": "RHA",
+        "name": "Royal Hawaiian Airways Inc."
+    },
+    {
+        "id": 1131,
+        "code": "RIA",
+        "name": "Trump Air"
+    },
+    {
+        "id": 1132,
+        "code": "RIC",
+        "name": "Richardson Aviation"
+    },
+    {
+        "id": 1133,
+        "code": "RID",
+        "name": "Indiana Airways Inc. (Reid"
+    },
+    {
+        "id": 1134,
+        "code": "RIO",
+        "name": "Rio Airways Inc."
+    },
+    {
+        "id": 1135,
+        "code": "RIQ",
+        "name": "Rich International Airways"
+    },
+    {
+        "id": 1136,
+        "code": "RIV",
+        "name": "Riverside Air Service"
+    },
+    {
+        "id": 1137,
+        "code": "RJ",
+        "name": "Alia-(The) Royal Jordanian"
+    },
+    {
+        "id": 1138,
+        "code": "RJS",
+        "name": "Michigan Airways Inc."
+    },
+    {
+        "id": 1139,
+        "code": "RK",
+        "name": "Air Afrique"
+    },
+    {
+        "id": 1140,
+        "code": "RL",
+        "name": "UltrAir"
+    },
+    {
+        "id": 1141,
+        "code": "RL (1)",
+        "name": "Aerolineas Nicaraguenses"
+    },
+    {
+        "id": 1142,
+        "code": "RLQ",
+        "name": "Reliant Airlines"
+    },
+    {
+        "id": 1143,
+        "code": "RMH",
+        "name": "Rocky Mountain Helicopters"
+    },
+    {
+        "id": 1144,
+        "code": "RMV",
+        "name": "Ram Aviation"
+    },
+    {
+        "id": 1145,
+        "code": "RNQ",
+        "name": "Mytravel Airways"
+    },
+    {
+        "id": 1146,
+        "code": "RO",
+        "name": "Tarom Romanian Air Transpor"
+    },
+    {
+        "id": 1147,
+        "code": "ROA",
+        "name": "Royal West Airways Inc."
+    },
+    {
+        "id": 1148,
+        "code": "ROE",
+        "name": "Roederer Aviation Inc."
+    },
+    {
+        "id": 1149,
+        "code": "ROQ",
+        "name": "Aero Uruguay (1)"
+    },
+    {
+        "id": 1150,
+        "code": "ROS",
+        "name": "Great Western Airlines Inc."
+    },
+    {
+        "id": 1151,
+        "code": "ROY",
+        "name": "Royal American Airways Inc."
+    },
+    {
+        "id": 1152,
+        "code": "RP",
+        "name": "Chautauqua Airlines Inc."
+    },
+    {
+        "id": 1153,
+        "code": "RRT",
+        "name": "Air Freight Express"
+    },
+    {
+        "id": 1154,
+        "code": "RSC",
+        "name": "Resort Commuter"
+    },
+    {
+        "id": 1155,
+        "code": "RSQ",
+        "name": "Aerotransportes Entre Rios"
+    },
+    {
+        "id": 1156,
+        "code": "RSV",
+        "name": "Air-Serve"
+    },
+    {
+        "id": 1157,
+        "code": "RTQ",
+        "name": "Aerotour Dominicano Cxa"
+    },
+    {
+        "id": 1158,
+        "code": "RU",
+        "name": "AirBridgeCargo Airlines Limited"
+    },
+    {
+        "id": 1159,
+        "code": "RV",
+        "name": "Reeve Aleutian Airways Inc."
+    },
+    {
+        "id": 1160,
+        "code": "RVA",
+        "name": "Reeves Air"
+    },
+    {
+        "id": 1161,
+        "code": "RWG",
+        "name": "Air Rovers Inc."
+    },
+    {
+        "id": 1162,
+        "code": "RY",
+        "name": "Redcoat Air Cargo Limited"
+    },
+    {
+        "id": 1163,
+        "code": "RZZ",
+        "name": "Aeromech Inc."
+    },
+    {
+        "id": 1164,
+        "code": "S3",
+        "name": "Santa Barbara Airlines, C.A"
+    },
+    {
+        "id": 1165,
+        "code": "S4",
+        "name": "Sata Internacional"
+    },
+    {
+        "id": 1166,
+        "code": "S5",
+        "name": "Shuttle America Corp."
+    },
+    {
+        "id": 1167,
+        "code": "S6",
+        "name": "Star Air A/S"
+    },
+    {
+        "id": 1168,
+        "code": "S6 (1)",
+        "name": "Mountain Bird/Salmon Air"
+    },
+    {
+        "id": 1169,
+        "code": "SA",
+        "name": "South African Airways"
+    },
+    {
+        "id": 1170,
+        "code": "SAC",
+        "name": "Sundorph Aeronautical Corp."
+    },
+    {
+        "id": 1171,
+        "code": "SAH",
+        "name": "Sea Air Shuttle"
+    },
+    {
+        "id": 1172,
+        "code": "SAI",
+        "name": "Seair Alaska Airlines Inc."
+    },
+    {
+        "id": 1173,
+        "code": "SAJ",
+        "name": "Sajen Air Inc."
+    },
+    {
+        "id": 1174,
+        "code": "SAL",
+        "name": "Sallee''s Aviation"
+    },
+    {
+        "id": 1175,
+        "code": "SAM",
+        "name": "Samoan Airlines Inc."
+    },
+    {
+        "id": 1176,
+        "code": "SAQ",
+        "name": "Southern Air Transport Inc."
+    },
+    {
+        "id": 1177,
+        "code": "SAS",
+        "name": "Air Cortez International"
+    },
+    {
+        "id": 1178,
+        "code": "SAX",
+        "name": "Air Americana"
+    },
+    {
+        "id": 1179,
+        "code": "SBA",
+        "name": "Saber Aviation Inc."
+    },
+    {
+        "id": 1180,
+        "code": "SBN",
+        "name": "Suburban Airlines"
+    },
+    {
+        "id": 1181,
+        "code": "SBQ",
+        "name": "Skyjet S.A."
+    },
+    {
+        "id": 1182,
+        "code": "SCN",
+        "name": "Scott Aviation"
+    },
+    {
+        "id": 1183,
+        "code": "SCO",
+        "name": "Seaco Airlines Inc."
+    },
+    {
+        "id": 1184,
+        "code": "SCT",
+        "name": "Skyline Airlines"
+    },
+    {
+        "id": 1185,
+        "code": "SCY",
+        "name": "South Coast Airways"
+    },
+    {
+        "id": 1186,
+        "code": "SDQ",
+        "name": "St. Lucia Airways Limited"
+    },
+    {
+        "id": 1187,
+        "code": "SE",
+        "name": "XL Airways France"
+    },
+    {
+        "id": 1188,
+        "code": "SE (1)",
+        "name": "Das Air Cargo"
+    },
+    {
+        "id": 1189,
+        "code": "SEB",
+        "name": "Seaborne Aviation"
+    },
+    {
+        "id": 1190,
+        "code": "SEG",
+        "name": "Seagull Air Service"
+    },
+    {
+        "id": 1191,
+        "code": "SEM",
+        "name": "Semo Aviation Inc."
+    },
+    {
+        "id": 1192,
+        "code": "SEP",
+        "name": "Southern Express Airways"
+    },
+    {
+        "id": 1193,
+        "code": "SEQ",
+        "name": "Sky Service F.B.O."
+    },
+    {
+        "id": 1194,
+        "code": "SER",
+        "name": "Service Aviation Inc."
+    },
+    {
+        "id": 1195,
+        "code": "SFI",
+        "name": "Stahmannfarms Inc."
+    },
+    {
+        "id": 1196,
+        "code": "SFO",
+        "name": "Sfo Helicopter Airlines Inc."
+    },
+    {
+        "id": 1197,
+        "code": "SFQ",
+        "name": "Pacific International Airlines Inc."
+    },
+    {
+        "id": 1198,
+        "code": "SFQ (1)",
+        "name": "Southern Frontier Air Trans"
+    },
+    {
+        "id": 1199,
+        "code": "SFS",
+        "name": "Sierra Flite Service Inc."
+    },
+    {
+        "id": 1200,
+        "code": "SG",
+        "name": "Jetsgo"
+    },
+    {
+        "id": 1201,
+        "code": "SH",
+        "name": "Servicio Aereo De Honduras"
+    },
+    {
+        "id": 1202,
+        "code": "SHS",
+        "name": "Shasta Air Inc."
+    },
+    {
+        "id": 1203,
+        "code": "SHV",
+        "name": "Shavano Air Inc."
+    },
+    {
+        "id": 1204,
+        "code": "SI",
+        "name": "Sierra Pacific Airlines"
+    },
+    {
+        "id": 1205,
+        "code": "SI (1)",
+        "name": "Jet America Airlines Inc."
+    },
+    {
+        "id": 1206,
+        "code": "SIA",
+        "name": "Silver State Airlines"
+    },
+    {
+        "id": 1207,
+        "code": "SIQ",
+        "name": "Premiair"
+    },
+    {
+        "id": 1208,
+        "code": "SIQ (1)",
+        "name": "Scanair"
+    },
+    {
+        "id": 1209,
+        "code": "SJA",
+        "name": "San Juan Airlines Inc."
+    },
+    {
+        "id": 1210,
+        "code": "SJQ",
+        "name": "Skycharter (Malton) Ltd."
+    },
+    {
+        "id": 1211,
+        "code": "SK",
+        "name": "Scandinavian Airlines Sys."
+    },
+    {
+        "id": 1212,
+        "code": "SKI",
+        "name": "Sunbird Inc."
+    },
+    {
+        "id": 1213,
+        "code": "SKJ",
+        "name": "Sky-Jet"
+    },
+    {
+        "id": 1214,
+        "code": "SKL",
+        "name": "Bas Airlines"
+    },
+    {
+        "id": 1215,
+        "code": "SKM",
+        "name": "Scheduled Skyways"
+    },
+    {
+        "id": 1216,
+        "code": "SKS",
+        "name": "Silver Kris Services Ltd."
+    },
+    {
+        "id": 1217,
+        "code": "SKT",
+        "name": "Skytrain"
+    },
+    {
+        "id": 1218,
+        "code": "SLO",
+        "name": "Slocum Air Inc."
+    },
+    {
+        "id": 1219,
+        "code": "SLQ",
+        "name": "Sky King Inc."
+    },
+    {
+        "id": 1220,
+        "code": "SLR",
+        "name": "Salair"
+    },
+    {
+        "id": 1221,
+        "code": "SLZ",
+        "name": "Southeast Airlines Inc."
+    },
+    {
+        "id": 1222,
+        "code": "SM",
+        "name": "Sunworld International Airlines"
+    },
+    {
+        "id": 1223,
+        "code": "SMC",
+        "name": "Stopher Mechanical Inc."
+    },
+    {
+        "id": 1224,
+        "code": "SMO",
+        "name": "Samoa Aviation Inc."
+    },
+    {
+        "id": 1225,
+        "code": "SMQ",
+        "name": "Serv. Aerolineas Mexicanas"
+    },
+    {
+        "id": 1226,
+        "code": "SN",
+        "name": "Brussels Airlines N.V."
+    },
+    {
+        "id": 1227,
+        "code": "SN (1)",
+        "name": "Sabena Belgian World Air."
+    },
+    {
+        "id": 1228,
+        "code": "SNA",
+        "name": "Aviation Associates"
+    },
+    {
+        "id": 1229,
+        "code": "SNB",
+        "name": "Ccair"
+    },
+    {
+        "id": 1230,
+        "code": "SNC",
+        "name": "Gelco Courier Services Inc."
+    },
+    {
+        "id": 1231,
+        "code": "SNE",
+        "name": "Shawnee Airlines"
+    },
+    {
+        "id": 1232,
+        "code": "SNK",
+        "name": "Spernak Airways Inc."
+    },
+    {
+        "id": 1233,
+        "code": "SNV",
+        "name": "Sierra Nevada Airways"
+    },
+    {
+        "id": 1234,
+        "code": "SO",
+        "name": "Swiss World Airways"
+    },
+    {
+        "id": 1235,
+        "code": "SOA",
+        "name": "Mall Airways Inc."
+    },
+    {
+        "id": 1236,
+        "code": "SOE",
+        "name": "Sky One Express"
+    },
+    {
+        "id": 1237,
+        "code": "SOL",
+        "name": "Soonair Lines Inc."
+    },
+    {
+        "id": 1238,
+        "code": "SOP",
+        "name": "South Pacific Island Airway"
+    },
+    {
+        "id": 1239,
+        "code": "SPF",
+        "name": "Springfield Air Service"
+    },
+    {
+        "id": 1240,
+        "code": "SPG",
+        "name": "Springdale Air"
+    },
+    {
+        "id": 1241,
+        "code": "SPH",
+        "name": "Spirit Helicopter"
+    },
+    {
+        "id": 1242,
+        "code": "SPQ",
+        "name": "Sun Pacific International"
+    },
+    {
+        "id": 1243,
+        "code": "SPR",
+        "name": "Sportsman Flying Service"
+    },
+    {
+        "id": 1244,
+        "code": "SQ",
+        "name": "Singapore Airlines Ltd."
+    },
+    {
+        "id": 1245,
+        "code": "SR",
+        "name": "Swissair Transport Co. Ltd."
+    },
+    {
+        "id": 1246,
+        "code": "SRA",
+        "name": "Star Aviation"
+    },
+    {
+        "id": 1247,
+        "code": "SRL",
+        "name": "Sterling Air Service"
+    },
+    {
+        "id": 1248,
+        "code": "SS",
+        "name": "Corsair International"
+    },
+    {
+        "id": 1249,
+        "code": "SSA",
+        "name": "S. S. Airways Inc."
+    },
+    {
+        "id": 1250,
+        "code": "SSP",
+        "name": "Southern Seaplane"
+    },
+    {
+        "id": 1251,
+        "code": "SSQ",
+        "name": "Superior Airways Limited"
+    },
+    {
+        "id": 1252,
+        "code": "SSS",
+        "name": "Sierra Express Inc."
+    },
+    {
+        "id": 1253,
+        "code": "SST",
+        "name": "Seaplane Shuttle Transport"
+    },
+    {
+        "id": 1254,
+        "code": "ST",
+        "name": "Belize Airways Limited"
+    },
+    {
+        "id": 1255,
+        "code": "STA",
+        "name": "State Airlines Inc."
+    },
+    {
+        "id": 1256,
+        "code": "STF",
+        "name": "Trans East International"
+    },
+    {
+        "id": 1257,
+        "code": "STG",
+        "name": "Sedalia Marshall Boonvl Stg"
+    },
+    {
+        "id": 1258,
+        "code": "STQ",
+        "name": "Skycraft Air Transport Inc."
+    },
+    {
+        "id": 1259,
+        "code": "STR",
+        "name": "Star Aviation Corporation"
+    },
+    {
+        "id": 1260,
+        "code": "STW",
+        "name": "Stateswest Airlines"
+    },
+    {
+        "id": 1261,
+        "code": "STZ",
+        "name": "Air America Inc."
+    },
+    {
+        "id": 1262,
+        "code": "SU",
+        "name": "Aeroflot Russian Airlines"
+    },
+    {
+        "id": 1263,
+        "code": "SUA",
+        "name": "Sunshine Airlines"
+    },
+    {
+        "id": 1264,
+        "code": "SUI",
+        "name": "Sun International Airways"
+    },
+    {
+        "id": 1265,
+        "code": "SUT",
+        "name": "Sunbelt"
+    },
+    {
+        "id": 1266,
+        "code": "SUX",
+        "name": "Sunair Express LLC"
+    },
+    {
+        "id": 1267,
+        "code": "SV",
+        "name": "Saudi Arabian Airlines Corp"
+    },
+    {
+        "id": 1268,
+        "code": "SVL",
+        "name": "Sun Valley Airlines"
+    },
+    {
+        "id": 1269,
+        "code": "SVW",
+        "name": "Global Jet Luxembourg, Sa"
+    },
+    {
+        "id": 1270,
+        "code": "SWA",
+        "name": "Sunwest Airlines"
+    },
+    {
+        "id": 1271,
+        "code": "SWT",
+        "name": "Swift Aire Lines Inc."
+    },
+    {
+        "id": 1272,
+        "code": "SX",
+        "name": "Skybus Airlines, Inc."
+    },
+    {
+        "id": 1273,
+        "code": "SX (1)",
+        "name": "Aeroejecutivo S.A."
+    },
+    {
+        "id": 1274,
+        "code": "SXP",
+        "name": "Sierra Expressway"
+    },
+    {
+        "id": 1275,
+        "code": "SY",
+        "name": "Sun Country Airlines d/b/a MN Airlines"
+    },
+    {
+        "id": 1276,
+        "code": "SYB",
+        "name": "Skybus Express Airlines"
+    },
+    {
+        "id": 1277,
+        "code": "SYM",
+        "name": "Skymaster"
+    },
+    {
+        "id": 1278,
+        "code": "SZQ",
+        "name": "Aerolineas El Salvador S A"
+    },
+    {
+        "id": 1279,
+        "code": "T3",
+        "name": "Tristar Airlines Inc."
+    },
+    {
+        "id": 1280,
+        "code": "T9",
+        "name": "TransMeridian Airlines"
+    },
+    {
+        "id": 1281,
+        "code": "TA",
+        "name": "Taca International Airlines"
+    },
+    {
+        "id": 1282,
+        "code": "TAC",
+        "name": "Air Colorado"
+    },
+    {
+        "id": 1283,
+        "code": "TAF",
+        "name": "Tri Air Freight"
+    },
+    {
+        "id": 1284,
+        "code": "TAL",
+        "name": "Tejas Airlines Inc."
+    },
+    {
+        "id": 1285,
+        "code": "TAQ",
+        "name": "Taquan Air Service"
+    },
+    {
+        "id": 1286,
+        "code": "TAS",
+        "name": "Yosemite Airlines Inc."
+    },
+    {
+        "id": 1287,
+        "code": "TAT",
+        "name": "Talarik Creek Air Taxi"
+    },
+    {
+        "id": 1288,
+        "code": "TB",
+        "name": "TUI Airlines Belgium N.V. d/b/a Jetairfly"
+    },
+    {
+        "id": 1289,
+        "code": "TB (1)",
+        "name": "USAir Shuttle"
+    },
+    {
+        "id": 1290,
+        "code": "TBQ",
+        "name": "Triair Bermuda Flt Operations"
+    },
+    {
+        "id": 1291,
+        "code": "TCA",
+        "name": "Trans Catalina Airlines"
+    },
+    {
+        "id": 1292,
+        "code": "TCE",
+        "name": "Oceanair Line"
+    },
+    {
+        "id": 1293,
+        "code": "TCI",
+        "name": "Trans California Airlines"
+    },
+    {
+        "id": 1294,
+        "code": "TCL",
+        "name": "Trans-Central Airlines Inc."
+    },
+    {
+        "id": 1295,
+        "code": "TCO",
+        "name": "Trans-Colorado Airlines"
+    },
+    {
+        "id": 1296,
+        "code": "TCQ",
+        "name": "Express.Net Airlines"
+    },
+    {
+        "id": 1297,
+        "code": "TDQ",
+        "name": "Venexcargo"
+    },
+    {
+        "id": 1298,
+        "code": "TDQ (1)",
+        "name": "Transcarga"
+    },
+    {
+        "id": 1299,
+        "code": "TEN",
+        "name": "Tennessee Airways Inc."
+    },
+    {
+        "id": 1300,
+        "code": "TER",
+        "name": "Terre Haute Air Commuter"
+    },
+    {
+        "id": 1301,
+        "code": "TFQ",
+        "name": "Trans International Airlines Inc."
+    },
+    {
+        "id": 1302,
+        "code": "TFZ",
+        "name": "Tri-State Airlines Inc."
+    },
+    {
+        "id": 1303,
+        "code": "TG",
+        "name": "Thai Airways International Ltd."
+    },
+    {
+        "id": 1304,
+        "code": "TGO",
+        "name": "Trans Air Cargo Inc."
+    },
+    {
+        "id": 1305,
+        "code": "TGQ",
+        "name": "Tranps Aereos Guatemaltecos"
+    },
+    {
+        "id": 1306,
+        "code": "TH",
+        "name": "Transmile Air Service"
+    },
+    {
+        "id": 1307,
+        "code": "THA",
+        "name": "Tropical Helicopter Airways"
+    },
+    {
+        "id": 1308,
+        "code": "THO",
+        "name": "Thorson Aviation"
+    },
+    {
+        "id": 1309,
+        "code": "THQ",
+        "name": "T-Bird Air Inc."
+    },
+    {
+        "id": 1310,
+        "code": "TIA",
+        "name": "Trans Air Inc."
+    },
+    {
+        "id": 1311,
+        "code": "TIE",
+        "name": "Trans International Express"
+    },
+    {
+        "id": 1312,
+        "code": "TIQ",
+        "name": "Tyrolean Jet Service"
+    },
+    {
+        "id": 1313,
+        "code": "TIS",
+        "name": "Skyfreight"
+    },
+    {
+        "id": 1314,
+        "code": "TJ",
+        "name": "Jet Charter Service Inc."
+    },
+    {
+        "id": 1315,
+        "code": "TK",
+        "name": "Turk Hava Yollari A.O."
+    },
+    {
+        "id": 1316,
+        "code": "TKQ",
+        "name": "Trans-Air-Link Corporation"
+    },
+    {
+        "id": 1317,
+        "code": "TLQ",
+        "name": "Trans-Mediterranean Airways"
+    },
+    {
+        "id": 1318,
+        "code": "TMA",
+        "name": "Trans Mo Airlines"
+    },
+    {
+        "id": 1319,
+        "code": "TN",
+        "name": "Air Tahiti Nui"
+    },
+    {
+        "id": 1320,
+        "code": "TNQ",
+        "name": "Emery Worldwide Airlines"
+    },
+    {
+        "id": 1321,
+        "code": "TNS",
+        "name": "Transtate Aviation"
+    },
+    {
+        "id": 1322,
+        "code": "TP",
+        "name": "Tap-Portuguese Airlines"
+    },
+    {
+        "id": 1323,
+        "code": "TPQ",
+        "name": "Aerial Transit Company"
+    },
+    {
+        "id": 1324,
+        "code": "TQQ",
+        "name": "Taca Peru"
+    },
+    {
+        "id": 1325,
+        "code": "TR",
+        "name": "Transbrasil S.A."
+    },
+    {
+        "id": 1326,
+        "code": "TRA",
+        "name": "Aeromexico Travel"
+    },
+    {
+        "id": 1327,
+        "code": "TRI",
+        "name": "Great Plains Airlines Inc."
+    },
+    {
+        "id": 1328,
+        "code": "TRO",
+        "name": "Air Molakai"
+    },
+    {
+        "id": 1329,
+        "code": "TRP",
+        "name": "Trans Pennsylvania Airlines"
+    },
+    {
+        "id": 1330,
+        "code": "TRQ",
+        "name": "Blue Scandinavia Ab"
+    },
+    {
+        "id": 1331,
+        "code": "TRR",
+        "name": "Territorial Airlines"
+    },
+    {
+        "id": 1332,
+        "code": "TS",
+        "name": "Air Transat"
+    },
+    {
+        "id": 1333,
+        "code": "TSF",
+        "name": "American Central Airlines"
+    },
+    {
+        "id": 1334,
+        "code": "TSI",
+        "name": "Trans Sierra Airlines Inc."
+    },
+    {
+        "id": 1335,
+        "code": "TSQ",
+        "name": "TPI International Airways"
+    },
+    {
+        "id": 1336,
+        "code": "TTM",
+        "name": "The Time Machine"
+    },
+    {
+        "id": 1337,
+        "code": "TUL",
+        "name": "Tulsair Beechcraft Inc."
+    },
+    {
+        "id": 1338,
+        "code": "TUR",
+        "name": "Turner Aire"
+    },
+    {
+        "id": 1339,
+        "code": "TV",
+        "name": "Haiti Trans Air"
+    },
+    {
+        "id": 1340,
+        "code": "TV (1)",
+        "name": "Transamerica Airlines Inc."
+    },
+    {
+        "id": 1341,
+        "code": "TVL",
+        "name": "Travelair"
+    },
+    {
+        "id": 1342,
+        "code": "TW",
+        "name": "Trans World Airways LLC"
+    },
+    {
+        "id": 1343,
+        "code": "TWA",
+        "name": "Trans Western Airlines Utah"
+    },
+    {
+        "id": 1344,
+        "code": "TWE",
+        "name": "Trans World Express"
+    },
+    {
+        "id": 1345,
+        "code": "TX",
+        "name": "Soc.Nouvelle Air Guadeloupe"
+    },
+    {
+        "id": 1346,
+        "code": "TX (1)",
+        "name": "Transportes Aereos Nacional"
+    },
+    {
+        "id": 1347,
+        "code": "TXA",
+        "name": "Texas National Airlines"
+    },
+    {
+        "id": 1348,
+        "code": "TXE",
+        "name": "Trans Air (Hawaii)"
+    },
+    {
+        "id": 1349,
+        "code": "TXQ",
+        "name": "British Caribbean Airways"
+    },
+    {
+        "id": 1350,
+        "code": "TXY",
+        "name": "Texas Airways"
+    },
+    {
+        "id": 1351,
+        "code": "TYE",
+        "name": "Temsco Airlines"
+    },
+    {
+        "id": 1352,
+        "code": "TZ",
+        "name": "ATA Airlines d/b/a ATA"
+    },
+    {
+        "id": 1353,
+        "code": "TZQ",
+        "name": "First Choice Airways"
+    },
+    {
+        "id": 1354,
+        "code": "U2",
+        "name": "UFS Inc."
+    },
+    {
+        "id": 1355,
+        "code": "U5",
+        "name": "USA 3000 Airlines"
+    },
+    {
+        "id": 1356,
+        "code": "U7",
+        "name": "USA Jet Airlines Inc."
+    },
+    {
+        "id": 1357,
+        "code": "UA",
+        "name": "United Air Lines Inc."
+    },
+    {
+        "id": 1358,
+        "code": "UAI",
+        "name": "Universal Airways Inc."
+    },
+    {
+        "id": 1359,
+        "code": "UC",
+        "name": "Ladeco"
+    },
+    {
+        "id": 1360,
+        "code": "UD",
+        "name": "Fast Air Carrier Ltd."
+    },
+    {
+        "id": 1361,
+        "code": "UH",
+        "name": "US Helicopter Corporation"
+    },
+    {
+        "id": 1362,
+        "code": "UMQ",
+        "name": "Air Manila Inc."
+    },
+    {
+        "id": 1363,
+        "code": "UN",
+        "name": "Transaero Airlines"
+    },
+    {
+        "id": 1364,
+        "code": "UNQ",
+        "name": "Overseas National Airways"
+    },
+    {
+        "id": 1365,
+        "code": "UP",
+        "name": "Bahamasair Holding Limited"
+    },
+    {
+        "id": 1366,
+        "code": "UR",
+        "name": "Empire Airlines Inc. (1)"
+    },
+    {
+        "id": 1367,
+        "code": "URQ",
+        "name": "Aero Uruguay"
+    },
+    {
+        "id": 1368,
+        "code": "US",
+        "name": "US Airways Inc. (Merged with America West 9/05. Reporting for both starting 10/07.)"
+    },
+    {
+        "id": 1369,
+        "code": "USA",
+        "name": "Air U.S."
+    },
+    {
+        "id": 1370,
+        "code": "UT",
+        "name": "Union De Transports Aeriens"
+    },
+    {
+        "id": 1371,
+        "code": "UTQ",
+        "name": "Universal Airlines Inc."
+    },
+    {
+        "id": 1372,
+        "code": "UX",
+        "name": "Air Europa"
+    },
+    {
+        "id": 1373,
+        "code": "UX (1)",
+        "name": "Air Illinois Inc."
+    },
+    {
+        "id": 1374,
+        "code": "UYQ",
+        "name": "Aerolineas Uruguayas S.A."
+    },
+    {
+        "id": 1375,
+        "code": "V4",
+        "name": "Vensecar International"
+    },
+    {
+        "id": 1376,
+        "code": "V5",
+        "name": "J.D.Valenciana De Aviation"
+    },
+    {
+        "id": 1377,
+        "code": "V8",
+        "name": "Iliamna Air Taxi"
+    },
+    {
+        "id": 1378,
+        "code": "V9",
+        "name": "Eagle Airlines"
+    },
+    {
+        "id": 1379,
+        "code": "VA",
+        "name": "Virgin Blue International Airlines t/a V Australia"
+    },
+    {
+        "id": 1380,
+        "code": "VA (1)",
+        "name": "Venezuelan International Airways"
+    },
+    {
+        "id": 1381,
+        "code": "VAG",
+        "name": "Vagabond Aviation Inc."
+    },
+    {
+        "id": 1382,
+        "code": "VAQ",
+        "name": "Vacationair"
+    },
+    {
+        "id": 1383,
+        "code": "VAS",
+        "name": "Valley Air Services"
+    },
+    {
+        "id": 1384,
+        "code": "VB",
+        "name": "Aeroenlaces Nacionales, S.A. de C.V. d/b/a VivaAerobus"
+    },
+    {
+        "id": 1385,
+        "code": "VB (1)",
+        "name": "Pacific Express"
+    },
+    {
+        "id": 1386,
+        "code": "VC",
+        "name": "Servicios Avensa"
+    },
+    {
+        "id": 1387,
+        "code": "VCQ",
+        "name": "Victory Air Transport Inc."
+    },
+    {
+        "id": 1388,
+        "code": "VE",
+        "name": "Aerovias Venezolanas-Avensa"
+    },
+    {
+        "id": 1389,
+        "code": "VER",
+        "name": "Britt Airlines Inc."
+    },
+    {
+        "id": 1390,
+        "code": "VEZ",
+        "name": "Valdez Airlines"
+    },
+    {
+        "id": 1391,
+        "code": "VH",
+        "name": "Aeropostal Alas De Venezuel"
+    },
+    {
+        "id": 1392,
+        "code": "VI",
+        "name": "Vieques Air Link Inc."
+    },
+    {
+        "id": 1393,
+        "code": "VIG",
+        "name": "Viking Express"
+    },
+    {
+        "id": 1394,
+        "code": "VIN",
+        "name": "Vale International Airlines"
+    },
+    {
+        "id": 1395,
+        "code": "VIQ",
+        "name": "Volga-Dnepr Airlines"
+    },
+    {
+        "id": 1396,
+        "code": "VIQ (1)",
+        "name": "Viscount Air Service Inc."
+    },
+    {
+        "id": 1397,
+        "code": "VIS",
+        "name": "Virgin Islands Seaplane"
+    },
+    {
+        "id": 1398,
+        "code": "VJT",
+        "name": "VistaJet Limited"
+    },
+    {
+        "id": 1399,
+        "code": "VK",
+        "name": "Air Tungaru Corporation"
+    },
+    {
+        "id": 1400,
+        "code": "VL",
+        "name": "Mid-South Aviation Inc."
+    },
+    {
+        "id": 1401,
+        "code": "VLA",
+        "name": "Village Aviation"
+    },
+    {
+        "id": 1402,
+        "code": "VLY",
+        "name": "Valley Airlines"
+    },
+    {
+        "id": 1403,
+        "code": "VOQ",
+        "name": "Avalon Aviation Ltd."
+    },
+    {
+        "id": 1404,
+        "code": "VP",
+        "name": "Viacao Aerea Sao Paulo"
+    },
+    {
+        "id": 1405,
+        "code": "VQ",
+        "name": "Vintage Props & Jets Inc."
+    },
+    {
+        "id": 1406,
+        "code": "VR",
+        "name": "Transportes Aereos De Cabo"
+    },
+    {
+        "id": 1407,
+        "code": "VS",
+        "name": "Virgin Atlantic Airways"
+    },
+    {
+        "id": 1408,
+        "code": "VSA",
+        "name": "VistaJet Luftfahrtunternehmen GmbH"
+    },
+    {
+        "id": 1409,
+        "code": "VV",
+        "name": "Aerosvit Ukranian Airlines"
+    },
+    {
+        "id": 1410,
+        "code": "VV (1)",
+        "name": "Challenge Air Transport Inc."
+    },
+    {
+        "id": 1411,
+        "code": "VV (2)",
+        "name": "Challenge Air International Inc."
+    },
+    {
+        "id": 1412,
+        "code": "VW",
+        "name": "Transportes Aeromar S.A de C.V"
+    },
+    {
+        "id": 1413,
+        "code": "VX",
+        "name": "Virgin America"
+    },
+    {
+        "id": 1414,
+        "code": "VX (1)",
+        "name": "Aces Airlines"
+    },
+    {
+        "id": 1415,
+        "code": "VY",
+        "name": "Highland Express Airways"
+    },
+    {
+        "id": 1416,
+        "code": "W3",
+        "name": "Arik Air International"
+    },
+    {
+        "id": 1417,
+        "code": "W4",
+        "name": "Mn Aviation, Inc."
+    },
+    {
+        "id": 1418,
+        "code": "W7",
+        "name": "Western Pacific Airlines"
+    },
+    {
+        "id": 1419,
+        "code": "W8",
+        "name": "Cargojet Airways Ltd."
+    },
+    {
+        "id": 1420,
+        "code": "W9",
+        "name": "Eastwind Airlines Inc."
+    },
+    {
+        "id": 1421,
+        "code": "WA",
+        "name": "Worldwide Airlines Services"
+    },
+    {
+        "id": 1422,
+        "code": "WA (1)",
+        "name": "Western Air Lines Inc."
+    },
+    {
+        "id": 1423,
+        "code": "WAC",
+        "name": "Air East Airlines"
+    },
+    {
+        "id": 1424,
+        "code": "WAI",
+        "name": "Wise Airlines Inc."
+    },
+    {
+        "id": 1425,
+        "code": "WAP",
+        "name": "Arrow Panama"
+    },
+    {
+        "id": 1426,
+        "code": "WAQ",
+        "name": "Air Charter Systems (Acs)"
+    },
+    {
+        "id": 1427,
+        "code": "WAR",
+        "name": "Waring Air"
+    },
+    {
+        "id": 1428,
+        "code": "WAW",
+        "name": "Westward Airways Inc."
+    },
+    {
+        "id": 1429,
+        "code": "WC",
+        "name": "Wien Air Alaska Inc."
+    },
+    {
+        "id": 1430,
+        "code": "WCA",
+        "name": "Walker''s International"
+    },
+    {
+        "id": 1431,
+        "code": "WCI",
+        "name": "Mountainwest Airlines"
+    },
+    {
+        "id": 1432,
+        "code": "WD",
+        "name": "Halisa Air"
+    },
+    {
+        "id": 1433,
+        "code": "WDQ",
+        "name": "Wardair Canada Inc."
+    },
+    {
+        "id": 1434,
+        "code": "WE",
+        "name": "Centurion Cargo Inc."
+    },
+    {
+        "id": 1435,
+        "code": "WEB",
+        "name": "Southeast Alaska Airlines"
+    },
+    {
+        "id": 1436,
+        "code": "WEQ",
+        "name": "Aero-Services-Corporate"
+    },
+    {
+        "id": 1437,
+        "code": "WES",
+        "name": "Western Star Airlines Inc."
+    },
+    {
+        "id": 1438,
+        "code": "WET",
+        "name": "Western Charter Inc."
+    },
+    {
+        "id": 1439,
+        "code": "WFS",
+        "name": "Wheeler Airlines"
+    },
+    {
+        "id": 1440,
+        "code": "WFT",
+        "name": "Westflight Aviation"
+    },
+    {
+        "id": 1441,
+        "code": "WG",
+        "name": "Sunwing Airlines Inc."
+    },
+    {
+        "id": 1442,
+        "code": "WGL",
+        "name": "Wrangell Air Service"
+    },
+    {
+        "id": 1443,
+        "code": "WGQ",
+        "name": "Gateway Aviation Limited"
+    },
+    {
+        "id": 1444,
+        "code": "WI",
+        "name": "Tradewinds Airlines"
+    },
+    {
+        "id": 1445,
+        "code": "WIA",
+        "name": "Wisc Air"
+    },
+    {
+        "id": 1446,
+        "code": "WIL",
+        "name": "Will''s Air"
+    },
+    {
+        "id": 1447,
+        "code": "WIR",
+        "name": "Williams Air Inc."
+    },
+    {
+        "id": 1448,
+        "code": "WL",
+        "name": "World Air Network"
+    },
+    {
+        "id": 1449,
+        "code": "WLH",
+        "name": "Welch Aviation"
+    },
+    {
+        "id": 1450,
+        "code": "WLQ",
+        "name": "Worldwide Airlines Inc."
+    },
+    {
+        "id": 1451,
+        "code": "WM",
+        "name": "Windward Islands Airways"
+    },
+    {
+        "id": 1452,
+        "code": "WN",
+        "name": "Southwest Airlines Co."
+    },
+    {
+        "id": 1453,
+        "code": "WNG",
+        "name": "Wings Airways"
+    },
+    {
+        "id": 1454,
+        "code": "WNQ",
+        "name": "Winair Inc."
+    },
+    {
+        "id": 1455,
+        "code": "WO",
+        "name": "World Airways Inc."
+    },
+    {
+        "id": 1456,
+        "code": "WP",
+        "name": "Island Air Hawaii"
+    },
+    {
+        "id": 1457,
+        "code": "WRA",
+        "name": "Wra Inc."
+    },
+    {
+        "id": 1458,
+        "code": "WRD",
+        "name": "Ward Air"
+    },
+    {
+        "id": 1459,
+        "code": "WRT",
+        "name": "Wright Airlines Inc."
+    },
+    {
+        "id": 1460,
+        "code": "WS",
+        "name": "Westjet"
+    },
+    {
+        "id": 1461,
+        "code": "WS (1)",
+        "name": "Suncoast Airlines Inc."
+    },
+    {
+        "id": 1462,
+        "code": "WSK",
+        "name": "AAR Western Skyways"
+    },
+    {
+        "id": 1463,
+        "code": "WST",
+        "name": "West Isle Air"
+    },
+    {
+        "id": 1464,
+        "code": "WSU",
+        "name": "Mission Air"
+    },
+    {
+        "id": 1465,
+        "code": "WT",
+        "name": "Nigeria Airways Ltd."
+    },
+    {
+        "id": 1466,
+        "code": "WTA",
+        "name": "Westates Airlines"
+    },
+    {
+        "id": 1467,
+        "code": "WV",
+        "name": "Air Greco, Inc., d/b/a Wings Air"
+    },
+    {
+        "id": 1468,
+        "code": "WV (1)",
+        "name": "Air South Inc. (1)"
+    },
+    {
+        "id": 1469,
+        "code": "WWI",
+        "name": "Wings West Airlines"
+    },
+    {
+        "id": 1470,
+        "code": "WWQ",
+        "name": "Worldways Canada Ltd."
+    },
+    {
+        "id": 1471,
+        "code": "X4",
+        "name": "Air Excursions LLC"
+    },
+    {
+        "id": 1472,
+        "code": "X9",
+        "name": "Omni Air Express"
+    },
+    {
+        "id": 1473,
+        "code": "XAA",
+        "name": "Aero Union Corp"
+    },
+    {
+        "id": 1474,
+        "code": "XAB",
+        "name": "Air Polynesia d/b/a DHL Cargo"
+    },
+    {
+        "id": 1475,
+        "code": "XAC",
+        "name": "Air Express International Airlines"
+    },
+    {
+        "id": 1476,
+        "code": "XAE",
+        "name": "Amerford Airways Inc."
+    },
+    {
+        "id": 1477,
+        "code": "XAF",
+        "name": "Astro-Wing Airlines Inc."
+    },
+    {
+        "id": 1478,
+        "code": "XAG",
+        "name": "Ball Brothers Inc."
+    },
+    {
+        "id": 1479,
+        "code": "XAH",
+        "name": "Hawaii Pacific Air"
+    },
+    {
+        "id": 1480,
+        "code": "XAI",
+        "name": "Burlington Northern Inc."
+    },
+    {
+        "id": 1481,
+        "code": "XAJ",
+        "name": "Central American International"
+    },
+    {
+        "id": 1482,
+        "code": "XAK",
+        "name": "Century Airlines Inc."
+    },
+    {
+        "id": 1483,
+        "code": "XAM",
+        "name": "Cohlmia Aviation"
+    },
+    {
+        "id": 1484,
+        "code": "XAO",
+        "name": "Dallas Flight Center"
+    },
+    {
+        "id": 1485,
+        "code": "XAQ",
+        "name": "Cam Air International Inc."
+    },
+    {
+        "id": 1486,
+        "code": "XAR",
+        "name": "Jet Way Inc."
+    },
+    {
+        "id": 1487,
+        "code": "XAS",
+        "name": "Klondike Air Inc."
+    },
+    {
+        "id": 1488,
+        "code": "XAT",
+        "name": "Michigan Peninsula Airways"
+    },
+    {
+        "id": 1489,
+        "code": "XAU",
+        "name": "Flight Line Inc."
+    },
+    {
+        "id": 1490,
+        "code": "XAY",
+        "name": "Pat Air"
+    },
+    {
+        "id": 1491,
+        "code": "XAZ",
+        "name": "Purolator Sky Courier Inc."
+    },
+    {
+        "id": 1492,
+        "code": "XBC",
+        "name": "Jet East Inc."
+    },
+    {
+        "id": 1493,
+        "code": "XBF",
+        "name": "WTC Airlines"
+    },
+    {
+        "id": 1494,
+        "code": "XBH",
+        "name": "Profit Airlines Inc."
+    },
+    {
+        "id": 1495,
+        "code": "XBI",
+        "name": "CF Air Freight"
+    },
+    {
+        "id": 1496,
+        "code": "XBJ",
+        "name": "International Air Service"
+    },
+    {
+        "id": 1497,
+        "code": "XBM",
+        "name": "Phh Air Inc."
+    },
+    {
+        "id": 1498,
+        "code": "XBP",
+        "name": "Circle Airfreight Corp."
+    },
+    {
+        "id": 1499,
+        "code": "XBQ",
+        "name": "Aeronaves De Puerto Rico"
+    },
+    {
+        "id": 1500,
+        "code": "XBR",
+        "name": "Allstates Air Cargo Inc."
+    },
+    {
+        "id": 1501,
+        "code": "XBT",
+        "name": "Pacific Alaska Airlines Inc."
+    },
+    {
+        "id": 1502,
+        "code": "XBV",
+        "name": "Nal Inc."
+    },
+    {
+        "id": 1503,
+        "code": "XBX",
+        "name": "Icb International Airlines"
+    },
+    {
+        "id": 1504,
+        "code": "XBZ",
+        "name": "Air Natl Aircraft Sal & Ser"
+    },
+    {
+        "id": 1505,
+        "code": "XC",
+        "name": "Air Caribbean (1)"
+    },
+    {
+        "id": 1506,
+        "code": "XCA",
+        "name": "Hawkins And Powers Aviation"
+    },
+    {
+        "id": 1507,
+        "code": "XDA",
+        "name": "Pacific Air Express Inc."
+    },
+    {
+        "id": 1508,
+        "code": "XDC",
+        "name": "Hemisphere Air Charter"
+    },
+    {
+        "id": 1509,
+        "code": "XDD",
+        "name": "International Parcel Express Inc."
+    },
+    {
+        "id": 1510,
+        "code": "XDE",
+        "name": "Air Train Inc."
+    },
+    {
+        "id": 1511,
+        "code": "XDF",
+        "name": "Salair Inc."
+    },
+    {
+        "id": 1512,
+        "code": "XDH",
+        "name": "Kitty Hawk Air Cargo"
+    },
+    {
+        "id": 1513,
+        "code": "XE",
+        "name": "ExpressJet Airlines Inc. (1)"
+    },
+    {
+        "id": 1514,
+        "code": "XF",
+        "name": "Vladivostok Air"
+    },
+    {
+        "id": 1515,
+        "code": "XJ",
+        "name": "Mesaba Airlines"
+    },
+    {
+        "id": 1516,
+        "code": "XK",
+        "name": "Aerotal"
+    },
+    {
+        "id": 1517,
+        "code": "XL",
+        "name": "Lan Ecuador"
+    },
+    {
+        "id": 1518,
+        "code": "XP",
+        "name": "Casino Express"
+    },
+    {
+        "id": 1519,
+        "code": "XPA",
+        "name": "Express Air d/b/a Sunrise"
+    },
+    {
+        "id": 1520,
+        "code": "XPE",
+        "name": "Amira Air GmbH"
+    },
+    {
+        "id": 1521,
+        "code": "XPQ",
+        "name": "International Cargo Xpress"
+    },
+    {
+        "id": 1522,
+        "code": "XV",
+        "name": "Presidential Airways Inc."
+    },
+    {
+        "id": 1523,
+        "code": "XY",
+        "name": "Munz Northern Airlines Inc."
+    },
+    {
+        "id": 1524,
+        "code": "XYZ",
+        "name": "Airpac Inc."
+    },
+    {
+        "id": 1525,
+        "code": "Y2",
+        "name": "Globespan Airways Limited d/b/a Flyglobespan"
+    },
+    {
+        "id": 1526,
+        "code": "Y4",
+        "name": "Concesionaria Vuela Compania De Aviacion SA de CV (Volaris)"
+    },
+    {
+        "id": 1527,
+        "code": "Y7",
+        "name": "Flyjet Limited d/b/a Silverjet"
+    },
+    {
+        "id": 1528,
+        "code": "Y8",
+        "name": "Yangtze River Express Airlines Company"
+    },
+    {
+        "id": 1529,
+        "code": "YB",
+        "name": "Trans Continental Airlines"
+    },
+    {
+        "id": 1530,
+        "code": "YBQ",
+        "name": "Yellow Bird Air"
+    },
+    {
+        "id": 1531,
+        "code": "YM",
+        "name": "Royal West Airlines"
+    },
+    {
+        "id": 1532,
+        "code": "YR",
+        "name": "Grand Canyon Airlines, Inc. d/b/a Grand Canyon Airlines d/b/a Scenic Airlines"
+    },
+    {
+        "id": 1533,
+        "code": "YV",
+        "name": "Mesa Airlines Inc."
+    },
+    {
+        "id": 1534,
+        "code": "YX",
+        "name": "Republic Airlines"
+    },
+    {
+        "id": 1535,
+        "code": "YX (1)",
+        "name": "Midwest Airline, Inc."
+    },
+    {
+        "id": 1536,
+        "code": "Z3",
+        "name": "PM Air, LLC"
+    },
+    {
+        "id": 1537,
+        "code": "Z3 (1)",
+        "name": "Promech"
+    },
+    {
+        "id": 1538,
+        "code": "ZA",
+        "name": "Accessair Holdings"
+    },
+    {
+        "id": 1539,
+        "code": "ZAQ",
+        "name": "Zas Airline Of Egypt"
+    },
+    {
+        "id": 1540,
+        "code": "ZB",
+        "name": "Monarch Airlines"
+    },
+    {
+        "id": 1541,
+        "code": "ZE",
+        "name": "Lineas Aereas Azteca"
+    },
+    {
+        "id": 1542,
+        "code": "ZFZ",
+        "name": "Mcphillips Flying Service"
+    },
+    {
+        "id": 1543,
+        "code": "ZIA",
+        "name": "Air New Mexico"
+    },
+    {
+        "id": 1544,
+        "code": "ZK",
+        "name": "Great Lakes Airlines"
+    },
+    {
+        "id": 1545,
+        "code": "ZKQ",
+        "name": "Zantop International"
+    },
+    {
+        "id": 1546,
+        "code": "ZL",
+        "name": "Affretair"
+    },
+    {
+        "id": 1547,
+        "code": "ZMZ",
+        "name": "Winnipesaukee Aviation Inc."
+    },
+    {
+        "id": 1548,
+        "code": "ZN",
+        "name": "Key Airlines Inc."
+    },
+    {
+        "id": 1549,
+        "code": "ZO",
+        "name": "Florida Express Inc."
+    },
+    {
+        "id": 1550,
+        "code": "ZP",
+        "name": "Air St. Thomas"
+    },
+    {
+        "id": 1551,
+        "code": "ZS",
+        "name": "Hispaniola Airways"
+    },
+    {
+        "id": 1552,
+        "code": "ZUQ",
+        "name": "Zuliana De Aviacion"
+    },
+    {
+        "id": 1553,
+        "code": "ZV",
+        "name": "Air Midwest Inc."
+    },
+    {
+        "id": 1554,
+        "code": "ZW",
+        "name": "Air Wisconsin Airlines Corp"
+    },
+    {
+        "id": 1555,
+        "code": "ZX",
+        "name": "Air Georgian"
+    },
+    {
+        "id": 1556,
+        "code": "ZX (1)",
+        "name": "Airbc Ltd."
+    },
+    {
+        "id": 1557,
+        "code": "ZY",
+        "name": "Atlantic Gulf Airlines"
+    },
+    {
+        "id": 1558,
+        "code": "ZYZ",
+        "name": "Skyway Aviation Inc."
+    }
+]
